@@ -1,0 +1,10 @@
+export default function OrderClose() {
+  return (
+    <script
+      language="javascript"
+      type="text/javascript"
+      src="https://stdpay.inicis.com/stdjs/INIStdPay_popup.js"
+      charset="UTF-8"
+    ></script>
+  );
+}

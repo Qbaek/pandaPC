@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /estimate/home
+Disallow: /estimate/
+Disallow: /assets/
+Disallow: /mypage/
+Disallow: /auth/
+Disallow: /board/
+Disallow: /marketplace/cart
+Disallow: /cart/view
+Allow: /
+Crawl-delay: 10
+Sitemap: https://pandaparts.co.kr/sitemap.xml
+
+
+#DaumWebMasterTool:2602f06e0bcae8a142e81f200180e0784acde3e052f443da6ea454b107857186:nP+qg0Z51LPzQrGXtBbjGg==

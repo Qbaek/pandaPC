@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://pandaparts.co.kr/sitemapMain.xml</loc> 
+  </sitemap>
+  <sitemap>
+    <loc>https://pandaparts.co.kr/sitemapMarketplace.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://pandaparts.co.kr/sitemapMarketplaceAdd.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://pandaparts.co.kr/sitemapMarketplaceAddSecond.xml</loc>
+  </sitemap>
+</sitemapindex>

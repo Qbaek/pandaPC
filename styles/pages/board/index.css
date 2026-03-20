@@ -1,0 +1,870 @@
+@import "./review";
+@import "./qna";
+@import "./write";
+@import "./view.css";
+
+.board-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+.board-text {
+  font-size: 25px;
+  color: black;
+  font-weight: var(--chakra-fontWeights-semibold);
+}
+.board-btn {
+  width: 120px;
+  height: 35px;
+  background-color: #f7323f;
+  color: white;
+  font-size: 15px;
+  font-weight: var(--chakra-fontWeights-semibold);
+  border: 1px solid #f7323f;
+  border-radius: 5px !important;
+}
+
+/* 신규 고객센터 시작 */
+.service_content {
+  width: 100%;
+  max-width: 1000px;
+  margin: 50px auto 90px;
+}
+
+.service_qna_head {
+  border-top: 1px solid #dcdcdc;
+}
+
+.service_content h1 {
+  font-weight: 500;
+  font-size: 1.5em;
+  float: left;
+  margin-bottom: 20px;
+}
+
+.service_qna_head tr:first-child {
+  border-top: none !important;
+}
+
+.service_qna_head tr th {
+  text-align: center !important;
+}
+.service_qna_body {
+  text-align: center;
+}
+
+.service_qna_body tr td:first-child {
+  text-align: left;
+  padding-left: 10px;
+}
+
+.service_qna_body tr td:last-child span {
+  /* border: #E53E3E !important;
+  color: #fff !important;
+  background-color: #E53E3E !important; */
+  border: #111 !important;
+  color: #fff !important;
+  background-color: #111 !important;
+  font-size: 14px !important;
+  border-radius: 0 !important;
+  padding: 5px 10px;
+}
+
+.service_qna_body tr td:last-child span.clear {
+  border: 1px solid #ccc !important;
+  color: #3e3d3c !important;
+  background-color: #fff !important;
+}
+
+.service_faq_body {
+  width: 100%;
+  clear: both;
+  display: block;
+  margin-top: 50px;
+}
+
+.service_faq_q {
+  border-top: 1px solid #dcdcdc;
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.service_faq_q p {
+  text-align: left;
+}
+
+.service_content .css-17mg6aq {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+.service_faq_body h2 {
+  color: #333;
+  font-size: 13px;
+}
+
+.service_faq_q {
+  background-color: #fbfbfb;
+}
+
+.service_faq_a > div {
+  background-color: #fff !important;
+  padding: 30px 10px 30px;
+  line-height: 1.5;
+}
+.service_faq_a > div p {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.service_notice_body td {
+  text-align: center;
+}
+
+.service_view_body {
+  clear: both;
+}
+
+.service_view_body h3 {
+  overflow: hidden;
+  border-top: 2px solid #000000;
+  border-bottom: 1px solid #000000;
+  background: #fff;
+  padding: 16px 0 17px 0;
+  color: #000000;
+  font-size: 17px;
+  font-weight: 400;
+  vertical-align: top;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.service_view_body_info {
+  overflow: hidden;
+  padding: 20px 0px 20px 0px;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+  clear: both;
+}
+
+.service_view_body_info span:first-child {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 10px;
+}
+.service_view_body_info span:nth-child(2) {
+  display: inline-block;
+  height: 10px;
+  margin: 0 0 0 7px;
+  color: #c4c4c4;
+  font-size: 15px;
+  font-weight: 400;
+  vertical-align: top;
+}
+.service_view_body_info span:nth-child(3) {
+  display: inline-block;
+  float: right;
+  text-align: right;
+  color: #c4c4c4;
+  font-size: 15px;
+  letter-spacing: -0.03em;
+}
+
+.service_view_body_cont {
+  min-height: 300px;
+  padding: 30px 0;
+  line-height: 1.8;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.service_view_notice_del {
+  margin: 10px 0 0 0;
+  float: left;
+  height: 45px;
+  line-height: 43px;
+  margin: 20px 0 0 5px;
+  width: 110px;
+  color: #fff;
+  border: 1px solid #f7323f;
+  text-align: center;
+  font-size: 15px;
+  background: #f7323f;
+}
+.service_view_notice_edit {
+  margin: 10px 0 0 0;
+  float: left;
+  height: 45px;
+  line-height: 43px;
+  margin: 20px 0 0 5px;
+  width: 110px;
+  color: #fff;
+  border: 1px solid #000000;
+  text-align: center;
+  font-size: 15px;
+  background: #000000;
+}
+
+.service_view_body_list {
+  margin: 10px 0 0 0;
+  float: right;
+  height: 45px;
+  line-height: 43px;
+  margin: 20px 0 0 5px;
+  width: 110px;
+  color: #fff;
+  border: 1px solid #000000;
+  text-align: center;
+  font-size: 15px;
+  background: #000000;
+}
+
+.service_view_notice_del:hover,
+.service_view_notice_edit:hover,
+.service_view_body_list:hover {
+  font-weight: 600;
+}
+
+.service_qna_write_title {
+  border: 1px solid #111;
+  width: 100%;
+  padding: 5px 10px;
+}
+
+.service_qna_write_content {
+  border: 1px solid #111;
+  width: 100%;
+  padding: 5px 10px;
+  min-height: 500px;
+}
+
+.notice_edit textarea {
+  margin-top: 30px;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #f0f0f0;
+}
+
+.notice_edit > div {
+  margin-bottom: 20px;
+  float: right;
+}
+.service_view_body_qna_info > div {
+  overflow: hidden;
+  padding: 20px 0px 20px 0px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.service_view_body_date {
+  margin-top: 20px;
+}
+
+.service_qna_write_submit {
+  width: 150px !important;
+  height: 60px !important;
+  margin: 60px auto !important;
+  border: #e53e3e !important;
+  color: #fff !important;
+  background-color: #e53e3e !important;
+  cursor: pointer !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  display: block !important;
+  border-radius: 0 !important;
+}
+
+.service_qna_write_submit:hover,
+.service_qna_write_btn:hover {
+  font-weight: 600 !important;
+}
+
+.service_qna_write_btn {
+  border: #e53e3e !important;
+  float: right;
+  padding: 5px 10px;
+  margin-bottom: 20px;
+  color: #fff !important;
+  background-color: #e53e3e !important;
+  cursor: pointer !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  display: block !important;
+  border-radius: 0 !important;
+}
+
+.service_review_item_link {
+  color: #3182ce;
+}
+.service_review_item_link:hover {
+  font-weight: 600;
+}
+
+/* 신규 고객센터 끝 */
+
+/* board 메뉴 */
+.board_menu {
+  width: 100%;
+  margin: 0 auto 20px;
+  height: 60px;
+  border-bottom: 1px solid #d8dade;
+  padding: 15px 0;
+}
+
+.board_menu ul {
+  height: 30px;
+  margin: 0 auto;
+  max-width: 1400px;
+  width: fit-content;
+}
+
+.board_menu ul li {
+  float: left;
+  color: #363636;
+  font-size: 14px;
+  text-align: center;
+  padding: 0 5px;
+
+  letter-spacing: -0.07em;
+  width: fit-content;
+}
+.board_menu ul li button,
+.board_menu ul li a {
+  position: relative;
+  border: 1px solid rgb(216, 218, 222);
+  border-radius: 999px;
+  line-height: 1.2;
+  height: 28px;
+  padding: 0 10px;
+}
+
+.board_menu ul li button.active,
+.board_menu ul li.active button,
+.board_menu ul li a.active {
+  background-color: rgb(217, 230, 252);
+  border: 1px solid rgb(44, 47, 242) !important;
+  color: rgb(35, 36, 139);
+  box-shadow: none !important;
+}
+
+.board_menu ul li:first-child button {
+  width: 48px;
+}
+.board_menu ul li:nth-child(2) button {
+  width: 50px;
+}
+.board_menu ul li:nth-child(3) button {
+  width: 74px;
+}
+.board_menu ul li:nth-child(4) button {
+  width: 74px;
+}
+.board_menu ul li:nth-child(5) button {
+  width: 74px;
+}
+.board_menu ul li:nth-child(6) button {
+  width: 126px;
+}
+.board_menu ul li:nth-child(7) button {
+  width: 61px;
+}
+
+/* 보드 상세 구역 */
+.board_content {
+  max-width: 1400px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+.board_content h1 {
+  font-weight: 500;
+  font-size: 30px;
+  margin-bottom: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: block;
+  margin-bottom: 20px;
+  max-width: 1400px;
+  margin: 0 auto 50px;
+  display: block;
+  text-align: center;
+}
+
+.board_content table {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1400px;
+}
+.board_content table th {
+  text-align: left;
+  border-bottom: 1px solid #dcdcdc;
+  background-color: #fbfbfb;
+  width: 250px;
+  padding: 10px 25px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.board_content
+  table
+  td:not(.estimate_quote_gird_body table td, .quote_request_table table td) {
+  padding: 15px 0 15px 0px;
+  border-bottom: 1px solid #dcdcdc;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.board_content table td input:not(.board_content table td input[type="radio"]) {
+  width: 380px;
+  padding: 0 10px;
+  border: 1px solid #d6d6d6;
+  line-height: 30px;
+}
+.board_content table td:last-child label {
+  margin-bottom: 5px;
+  margin-right: 20px;
+}
+
+.board_content table tr:first-child {
+  border-top: 1px solid #573838;
+}
+
+.board_content button:hover {
+  font-weight: 600;
+}
+
+/* seller/event */
+.seller_event_wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.seller_event_banner_wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  /* background-color: #202e46; */
+  /* background-color: #000c20; */
+}
+
+.seller_event_banner {
+  width: 100%;
+  height: 500px;
+  max-width: 1400px;
+  position: relative;
+  background: url(../../../public/images/banner/banner_21.png) no-repeat 50% 54%;
+  background-size: cover;
+  margin: 0 auto;
+}
+
+.seller_event_banner_en {
+  width: 100%;
+  height: 120px;
+  max-width: 1100px;
+  position: relative;
+  background: url(../../../public/images/en/marketplace_pc_banner.jpg) no-repeat
+    50% 50%;
+  background-size: contain;
+  margin: 0 auto;
+}
+.seller_event_title {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  max-width: 1400px;
+  margin: 3% auto 5%;
+}
+
+.seller_event_title_en {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  max-width: 1100px;
+  margin: 3% auto 5%;
+}
+
+.seller_event_title h1,
+.seller_event_title_en h1 {
+  font-size: 35px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.seller_event_title p,
+.seller_event_title_en p {
+  font-size: 18px;
+}
+
+.seller_event_explain {
+  width: 100%;
+  height: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-top: 1px solid rgb(20, 24, 31);
+}
+
+.seller_event_explain_en {
+  width: 100%;
+  height: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-top: 1px solid rgb(20, 24, 31);
+}
+
+.seller_explain_section {
+  padding: 32px 0;
+  border-bottom: 1px solid rgb(216, 219, 222);
+}
+
+.seller_explain_section h3 {
+  font-size: 20px;
+}
+
+.seller_explain_section p {
+  font-size: 15px;
+  color: rgb(92, 96, 102);
+  margin-top: 12px;
+}
+
+.seller_explain_section a {
+  margin-left: 3.5px;
+  color: rgb(44, 47, 242);
+}
+
+/* 이벤트 페이지 */
+.event_btn {
+  width: 150px;
+  height: 50px;
+  font-size: 17.5px;
+  font-weight: bold;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #e53e3e;
+  text-align: center;
+  display: block;
+  padding: 13.5px 0;
+  margin: 0 auto;
+}
+
+/* QnA */
+.service_qna_btns {
+  width: 100%;
+  height: 30px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.board_qna_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board_qna_mobile {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.board_qna_items {
+  width: 100%;
+  height: 100%;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 10px 0;
+}
+
+.qna_items_title {
+  width: 100%;
+  height: 21px;
+  margin-bottom: 10px;
+}
+
+.qna_items_title a {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.qna_items_btm {
+  width: 100%;
+  height: 30px;
+  margin-top: 10px;
+}
+
+.qna_items_date {
+  float: left;
+  font-size: 13.5px;
+  color: #90a1b9;
+}
+
+.qna_items_status {
+  float: right;
+  width: 70px !important;
+  height: 30px !important;
+  border: #111 !important;
+  color: #fff !important;
+  background-color: #111 !important;
+  font-size: 14px !important;
+  border-radius: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 구매후기 */
+.board_review_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board_review_mobile {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.board_review_items {
+  width: 100%;
+  height: 100%;
+  border-top: 1px solid #e5e5e5;
+  padding: 10px 0;
+}
+
+.board_review_items:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.review_items_number {
+  width: 100%;
+  position: relative;
+  height: 21px;
+  margin-bottom: 10px;
+}
+
+.board_review_product {
+  width: 100%;
+  height: 40px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.board_review_content {
+  width: 100%;
+  position: relative;
+  height: fit-content;
+  margin-bottom: 15px;
+}
+
+.board_review_btm {
+  width: 100%;
+  position: relative;
+  height: 21px;
+}
+
+.board_review_reviewer {
+  float: left;
+}
+
+.board_review_date {
+  float: right;
+  font-size: 13.5px;
+  color: #90a1b9;
+}
+
+/* 공지사항 */
+.service_qna_btns {
+  width: 100%;
+  height: 30px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.board_notice_mobile {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.board_notice_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.board_notice_items {
+  width: 100%;
+  height: 100%;
+  border-top: 1px solid #e5e5e5;
+  padding: 10px 0;
+}
+
+.board_notice_mobile ul li:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.notice_items_number {
+  width: 100%;
+  position: relative;
+  height: 21px;
+  margin-bottom: 10px;
+}
+
+.notice_items_title {
+  width: 100%;
+  height: 25px;
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.notice_items_date {
+  width: 100%;
+  height: 21px;
+  position: relative;
+}
+
+.notice_items_date span {
+  float: right;
+  color: #90a1b9;
+  font-size: 13.5px;
+}
+
+@media (max-width: 1400px) {
+  .seller_event_banner,
+  .seller_event_title,
+  .seller_event_explain {
+    max-width: 100%;
+  }
+
+  .seller_event_title {
+    width: 94%;
+  }
+
+  .seller_event_explain {
+    width: 94%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .seller_event_banner_en,
+  .seller_event_title_en,
+  .seller_event_explain_en {
+    max-width: 100%;
+  }
+
+  .seller_event_title_en {
+    width: 94%;
+  }
+
+  .seller_event_explain_en {
+    width: 94%;
+  }
+}
+
+@media (max-width: 900px) {
+  .seller_event_banner {
+    background: url(../../../public/images/mobile/marketplace_introdue_banner.png)
+      no-repeat 50% 50%;
+    background-size: cover;
+  }
+
+  .seller_event_banner_en {
+    background: url(../../../public/images/mobile/marketplace_en_introduce_mobile.png)
+      no-repeat 50% 50%;
+    background-size: cover;
+
+    height: 350px;
+  }
+}
+
+@media (max-width: 820px) {
+  .seller_event_title h1,
+  .seller_event_title_en h1 {
+    font-size: 30px;
+  }
+
+  .seller_event_title p,
+  .seller_event_title_en p {
+    font-size: 15px;
+  }
+
+  .seller_explain_section h3 {
+    font-size: 17.5px;
+  }
+
+  .seller_explain_section p {
+    font-size: 13.5px;
+  }
+
+  .board_qna_table {
+    display: none;
+  }
+
+  .board_qna_mobile {
+    display: block;
+  }
+
+  .board_review_table {
+    display: none;
+  }
+
+  .board_review_mobile {
+    display: block;
+  }
+
+  .board_notice_table {
+    display: none;
+  }
+  .board_notice_mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 650px) {
+  .board_menu {
+    overflow-x: scroll;
+    width: 100%;
+  }
+
+  .board_menu ul {
+    display: flex;
+    width: 100%;
+  }
+
+  .board_menu ul li {
+    float: unset;
+    padding: 0 7.5px;
+  }
+}
+
+@media (max-width: 650px) {
+  .mypage_order_search {
+    border: none;
+    padding: 0;
+    height: 70px;
+    width: 95%;
+    margin: 0 auto 50px;
+  }
+
+  .seller_event_banner_en {
+    height: 250px;
+  }
+}

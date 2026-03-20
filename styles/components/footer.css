@@ -1,0 +1,315 @@
+#footer_pc {
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  position: relative;
+  border-top: 1px solid #d8dade;
+}
+#footer_pc footer {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.ft_lft {
+  position: relative;
+  width: 57%;
+  height: 100%;
+  float: left;
+}
+
+.ft_lft ul li {
+  float: left;
+  margin-right: 7.5px;
+}
+.ft_rt {
+  position: relative;
+
+  width: 43%;
+  height: 100%;
+  float: left;
+  padding: 30px 0 0 0;
+}
+
+.ft_logo {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.ft_logo.mobile {
+  display: none;
+}
+
+.ft_menu.mobile {
+  display: none;
+}
+
+.ft_address p {
+  font-size: 12.5px;
+  color: #80868e;
+  line-height: 1.5;
+}
+
+.ft_address b {
+  font-weight: normal;
+  margin: 0 2.5px;
+}
+
+.ft_menu {
+  font-size: 12.5px;
+  color: #80868e;
+  margin-top: 10px;
+}
+
+.ft_menu > div,
+.ft_menu ul {
+  float: left;
+  margin-right: 10px;
+}
+
+.ft_rt > div {
+  width: fit-content;
+  float: left;
+  /* float: right; */
+}
+
+.ft_rt > div h3 {
+  font-weight: 500;
+  font-size: 15px;
+  color: #a2aab9;
+  margin-bottom: 10px;
+}
+.ft_rt p {
+  line-height: 1.75;
+}
+.ft_rt p span {
+  display: inline-block;
+  margin-right: 10px;
+  color: #80868e;
+  width: 90px;
+}
+
+.ft_rt p b {
+  font-weight: 400;
+  color: #80868e;
+}
+
+.ft_rt p .except {
+  font-weight: 400;
+  color: #80868e;
+  width: unset;
+  margin-left: 5px;
+  margin-right: 0;
+}
+
+.maxist_body {
+  width: 100%;
+  clear: both;
+  min-height: 120px;
+}
+
+/* 푸터 반응형 footer viewport */
+@media (max-width: 1460px) {
+  #footer_pc {
+    padding: 0 3%;
+  }
+}
+
+@media (max-width: 1300px) {
+  /* footer */
+  .ft_address p,
+  .ft_menu,
+  .ft_rt p {
+    font-size: 11px;
+  }
+
+  .ft_rt > div h3 {
+    font-size: 13px;
+  }
+}
+
+/* 1024px 직전 */
+@media (max-width: 1070px) {
+  #footer_pc footer {
+    margin: 0 auto 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ft_logo img {
+    width: 180px;
+    margin: 0 auto 1.25rem;
+  }
+
+  .ft_logo.mobile {
+    display: block;
+    order: 1;
+    margin-top: 30px;
+  }
+
+  .ft_lft .ft_logo {
+    display: none;
+  }
+
+  .ft_lft {
+    order: 3;
+  }
+  .ft_rt {
+    order: 2;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .ft_lft,
+  .ft_rt {
+    float: unset;
+    width: 100%;
+    height: 50%;
+  }
+
+  .ft_lft p b {
+    display: none;
+  }
+
+  .ft_lft p span {
+    display: block;
+  }
+
+  .ft_address p,
+  .ft_menu,
+  .ft_rt p {
+    font-size: 13.5px;
+    text-align: center;
+    line-height: 25px;
+  }
+
+  .ft_rt > div h3 {
+    font-size: 15px;
+  }
+
+  .ft_menu ul {
+    width: 100%;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    float: unset;
+  }
+
+  .ft_lft .ft_menu {
+    display: none;
+  }
+
+  .ft_menu.mobile {
+    display: block;
+    order: 4;
+  }
+
+  .ft_menu.mobile ul {
+    margin: 15px 0;
+  }
+
+  .ft_menu.mobile ul li {
+    margin-right: 10px;
+  }
+
+  .ft_menu.mobile ul li a {
+    text-align: center;
+  }
+
+  .ft_menu > div {
+    float: unset;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ft_rt > div {
+    float: unset;
+    margin: 0 auto;
+  }
+
+  .ft_rt > div h3 {
+    text-align: center;
+  }
+
+  .ft_rt > div .except {
+    display: block;
+  }
+
+  .ft_rt > div p {
+    text-align: left;
+  }
+
+  .ft_rt p .except {
+    margin-left: 0;
+  }
+}
+
+/* 기본 및 tablet 가로 */
+@media (max-width: 1024px) {
+  .maxist_body {
+    min-height: 200px;
+  }
+  .maxist_body_children {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .maxist_body .footer_menu .footer_menu_list {
+    height: 20px;
+    margin: 10px 0;
+    justify-content: center;
+  }
+
+  .maxist_body .footer_menu .footer_menu_list a {
+    display: block;
+    width: fit-content;
+    float: left;
+    -webkit-margin-start: none;
+    margin-inline-start: none;
+    padding: none;
+    font-size: 12px;
+  }
+
+  .maxist_body > div > div:first-child {
+    display: block;
+  }
+
+  .maxist_body > div > div:first-child > div {
+    padding: 1rem 10px;
+  }
+
+  .maxist_body > div > div:last-child p {
+    text-align: center;
+    font-size: 12px;
+    padding-top: 13px;
+  }
+
+  .maxist_body div {
+    width: 100%;
+  }
+
+  .maxist_body > div > div p {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .ft_menu.mobile ul {
+    display: block;
+    height: 60px;
+  }
+
+  .ft_menu.mobile ul li {
+    float: left;
+    width: 50%;
+    margin-right: 0;
+    margin-top: 5px;
+  }
+
+  .ft_menu.mobile ul li:nth-child(3),
+  .ft_menu.mobile ul li:nth-child(4),
+  .ft_menu.mobile ul li:nth-child(5) {
+    width: 33.33%;
+  }
+}

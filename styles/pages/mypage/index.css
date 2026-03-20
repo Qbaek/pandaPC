@@ -1,0 +1,1831 @@
+/* 배송지관리 페이지 */
+.shipping-search-address {
+  display: flex;
+}
+.shipping-checkbox {
+  justify-content: flex-end;
+}
+.shipping-modal-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+/* 포인트 페이지 */
+.point-Header {
+  display: flex;
+  justify-content: space-between;
+}
+.point-Header_text {
+  padding-top: 20px;
+  font-size: 12px;
+}
+.point-body {
+  border-top: 1px solid black;
+}
+
+.point-table_content,
+.point-table_point,
+.point-table_use_point,
+.point-table_datetime {
+  width: 200px;
+  font-size: 12px !important;
+  text-align: center !important;
+}
+.point-table_point {
+  width: 50px;
+}
+
+.point-table_datetime,
+.point-table_use_point {
+  width: 60px;
+}
+
+/* 쿠폰페이지 */
+.coupon-table_title,
+.coupon-table_discount,
+.coupon-table_deadline,
+.coupon-table_minimum {
+  width: 200px;
+  font-size: 12px !important;
+  text-align: center !important;
+}
+.coupon-table_discount,
+.coupon-table_deadline {
+  width: 50px;
+}
+
+.coupon-table_minimum {
+  width: 60px;
+}
+
+/* 주문내역 찾기 */
+.ordernum-main {
+  height: 500px;
+  width: 100%;
+}
+
+.ordernum-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 400px;
+  height: 250px;
+}
+.orderNum-input {
+  width: 100%;
+  min-width: 0px;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  position: relative;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  transition-property: var(--chakra-transition-property-common);
+  transition-duration: var(--chakra-transition-duration-normal);
+  font-size: var(--chakra-fontSizes-md);
+  -webkit-padding-start: var(--chakra-space-4);
+  padding-inline-start: var(--chakra-space-4);
+  -webkit-padding-end: var(--chakra-space-4);
+  padding-inline-end: var(--chakra-space-4);
+  height: var(--chakra-sizes-10);
+  border-radius: var(--chakra-radii-md);
+  border: 1px solid;
+  border-color: inherit;
+  background: inherit;
+  margin-top: var(--chakra-space-2);
+  padding: var(--chakra-space-6);
+}
+.orderNum-btn {
+  font-weight: bold;
+  width: 100%;
+  height: 40px;
+  border: 1px solid var(--panda-main-color);
+  font-size: 15px;
+  border-radius: 4px;
+  color: var(--panda-main-color);
+}
+.orderNum-btn:hover {
+  color: white;
+  background-color: var(--panda-main-color);
+}
+.check__order-input::placeholder {
+  text-align: left;
+  font-size: 14px;
+}
+
+/*  마이페이지 홈 */
+/* 마이페이지 메뉴판 */
+.mypage_menu_li {
+  width: 100%;
+  height: 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  padding-top: 20px;
+}
+
+.mypage_menu_li > div {
+  background-color: #1d184e;
+  border-radius: 100px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: 40px;
+}
+
+.mypage_menu_li > div > div {
+  float: left;
+  font-size: 15.5px;
+  text-align: center;
+  padding: 3px 20px;
+  color: #fff;
+  border-radius: 100px;
+  margin: 5px 5px 0 4px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.mypage_menu_li > div > div.active {
+  background-color: #fff;
+  color: #222;
+}
+
+.mypage_menu {
+  width: 100%;
+  margin: 0 auto 20px;
+  height: 60px;
+  border-bottom: 1px solid #d8dade;
+  padding: 15px 0;
+}
+
+.mypage_menu ul {
+  height: 30px;
+  margin: 0 auto;
+  max-width: 1400px;
+  width: fit-content;
+}
+
+.mypage_menu ul li {
+  float: left;
+  color: #363636;
+  font-size: 14px;
+  text-align: center;
+  padding: 0 5px;
+
+  letter-spacing: -0.07em;
+  width: fit-content;
+}
+.mypage_menu ul li button,
+.mypage_menu ul li a {
+  position: relative;
+  border: 1px solid rgb(216, 218, 222);
+  border-radius: 999px;
+  line-height: 1.2;
+  height: 28px;
+  padding: 0 10px;
+}
+
+.mypage_menu ul li button.active,
+.mypage_menu ul li.active button,
+.mypage_menu ul li a.active {
+  background-color: rgb(217, 230, 252);
+  border: 1px solid rgb(44, 47, 242) !important;
+  color: rgb(35, 36, 139);
+  box-shadow: none !important;
+}
+
+.mypage_menu ul li:first-child button {
+  width: 87px;
+}
+.mypage_menu ul li:nth-child(2) button {
+  width: 74px;
+}
+.mypage_menu ul li:nth-child(3) button {
+  width: 74px;
+}
+.mypage_menu ul li:nth-child(4) button {
+  width: 91px;
+}
+.mypage_menu ul li:nth-child(5) button {
+  width: 61px;
+}
+.mypage_menu ul li:nth-child(6) button {
+  width: 48px;
+}
+.mypage_menu ul li:nth-child(7) button {
+  width: 74px;
+}
+
+/* 마이페이지 상세 구역 */
+.mypage_tit_area {
+  max-width: 1400px;
+  height: 50px;
+  margin: 0 auto 30px;
+}
+
+.mypage_tit_area h1 {
+  font-weight: 500;
+  font-size: 1.5em;
+}
+
+.mypage_tit_area h1 span {
+  height: 24px;
+  width: 3px;
+  display: inline-block;
+  margin-right: 5px;
+  /* background-color: #362525; */
+  background-color: #1d184e;
+}
+
+/* 마이페이지 관련 */
+/* 신규 마이페이지 시작 */
+.mypage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 800px;
+  margin-bottom: 80px;
+}
+
+.mypage_tit h1 {
+  font-size: 35px;
+  text-align: center;
+  margin: 50px auto 75px;
+}
+
+.mypage_content {
+  max-width: 1400px;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+.mypage_content h1 {
+  font-weight: 500;
+  font-size: 30px;
+  margin-bottom: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: block;
+  margin-bottom: 20px;
+  max-width: 1400px;
+  margin: 0 auto 50px;
+  display: block;
+  text-align: center;
+}
+
+.mypage_info_ex_cont {
+  text-align: right;
+  font-size: 12px;
+  color: #e53e3e;
+  margin-bottom: 20px;
+}
+
+.mypage_content table {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1400px;
+}
+.mypage_content table th {
+  text-align: left;
+  border-bottom: 1px solid #dcdcdc;
+  background-color: #fbfbfb;
+  width: 250px;
+  padding: 10px 25px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.mypage_content
+  table
+  td:not(.estimate_quote_gird_body table td, .quote_request_table table td) {
+  padding: 15px 0 15px 0px;
+  border-bottom: 1px solid #dcdcdc;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.mypage_content
+  table
+  td
+  input:not(.mypage_content table td input[type="radio"]) {
+  width: 380px;
+  padding: 0 10px;
+  border: 1px solid #d6d6d6;
+  line-height: 30px;
+}
+.mypage_content table td:last-child label {
+  margin-bottom: 5px;
+  margin-right: 20px;
+}
+
+.mypage_content table tr:first-child {
+  border-top: 1px solid #573838;
+}
+
+.mypage_info_body td input,
+.mypage_info_body td label {
+  margin-left: 15px;
+}
+
+.mypage_info_register {
+  width: 150px;
+  height: 60px;
+  margin: 60px auto 0;
+  border: #e53e3e;
+  color: #fff;
+  background-color: #e53e3e;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 14px;
+  display: block;
+}
+
+.mypage_content button:hover {
+  font-weight: 600;
+}
+
+.mypage_order_head tr th {
+  padding: 9px 10px 10px 10px;
+  border-top: 1px solid #dbdbdb;
+  border-bottom: 1px solid #dbdbdb;
+  background-color: #f7f7f7;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  color: #000;
+}
+
+.mypage_order_body tr td:first-child {
+  text-align: center;
+  padding: 15px 10px 14px 10px;
+  color: #777;
+  /* border-right: 1px dotted #ededed; */
+  text-align: center;
+}
+
+.mypage_order_body tr td:first-child em,
+.mypage_order_body tr td:first-child p,
+.mypage_order_body tr td:first-child a {
+  display: block;
+  text-align: center;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.mypage_order_body tr:first-child td {
+  border-bottom: none !important;
+}
+
+.mypage_order_body tr td:first-child a {
+  border-bottom: 1px solid #e53e3e;
+  color: #e53e3e;
+  width: fit-content;
+  margin: 0 auto 5px;
+  font-weight: 600;
+}
+.mypage_order_body_front {
+  text-align: left !important;
+}
+
+.mypage_order_body_front p,
+.mypage_order_body_front a {
+  display: inline-block !important;
+}
+
+.mypage_order_front {
+  display: inline-block !important;
+  margin-right: 5px;
+}
+
+.mypage_order_body tr td span,
+.mypage_order_body tr td a {
+  display: block;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.mypage_order_body tr td:nth-child(2) span,
+.mypage_order_body tr td:nth-child(3) span,
+.mypage_order_body tr td:nth-child(4) span,
+.mypage_order_body tr td:nth-child(5) span {
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #ebebeb;
+}
+.mypage_order_body tr td:nth-child(2) span:last-child,
+.mypage_order_body tr td:nth-child(3) span:last-child,
+.mypage_order_body tr td:nth-child(4) span:last-child,
+.mypage_order_body tr td:nth-child(5) span:last-child {
+  border-bottom: none;
+}
+
+.mypage_order_items_trace {
+  background-color: #e53e3e;
+  border: 1px solid #e53e3e;
+  height: 30px;
+  width: 70px;
+  padding: 5px 1px;
+  color: #fff;
+  font-weight: 400;
+  display: block;
+  margin: 0 auto;
+}
+
+.mypage_order_items_trace:hover {
+  font-weight: 600;
+}
+
+.mypage_order_items_trace.disabled {
+  background-color: #ccc; /* 비활성화 시의 배경색 */
+  border: 1px solid #ccc; /* 비활성화 시의 테두리 색 */
+  color: #999; /* 비활성화 시의 글자 색 */
+  cursor: not-allowed; /* 비활성화 시 마우스 커서 */
+  font-weight: 400; /* 기본 글자 굵기 유지 */
+}
+
+.mypage_order_items_trace.disabled:hover {
+  font-weight: 400; /* 비활성화 상태에서는 hover 효과 적용 안 함 */
+}
+
+.mypage_order_search {
+  width: 100%;
+  height: 75px;
+  border: 2px solid #f0f0f0;
+  clear: both;
+  position: relative;
+  margin-bottom: 50px;
+  padding: 20px 20px 20px 30px;
+}
+
+.mypage_order_search label {
+  padding: 6px 15px 0 0;
+  columns: #777;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.mypage_order_search input {
+  width: 380px;
+  padding: 0 10px;
+  border: 1px solid #d6d6d6;
+  line-height: 30px;
+}
+
+.mypage_order_search button {
+  width: 50px;
+  height: 32px;
+  font-weight: 400;
+  color: #fff;
+  margin-left: 10px;
+  background-color: #e53e3e;
+}
+
+.mypage_order_search button:hover {
+  font-weight: 600;
+}
+
+.mypage_wish_btn {
+  margin-top: 15px;
+}
+
+.mypage_wish_btn button {
+  padding: 3px 10px 4px 10px;
+  color: #3e3d3c;
+  border: 1px solid #ccc !important;
+  text-align: center;
+  background-color: #fff !important;
+  margin-right: 7.5px;
+}
+
+.mypage_coupon_head th,
+.mypage_coupon_body td {
+  text-align: center !important;
+}
+
+.mypage_coupon_body td img {
+  margin: 0 auto 10px;
+}
+
+.mypage_coupon_menu {
+  clear: both;
+}
+
+.mypage_coupon_menu ul {
+  width: 100%;
+  height: 60px;
+  margin: 0 auto 50px;
+  float: none;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.mypage_coupon_menu ul li {
+  position: relative;
+  width: 200px;
+  font-size: 12px;
+  text-align: center;
+  z-index: 10;
+  float: left;
+}
+
+.mypage_coupon_menu ul li button {
+  margin: 0 0 0 -1px;
+  padding: 10px 20px 12px 20px;
+  color: #999;
+  font-size: 14px;
+  border: 1px solid #dadada;
+  background-color: #fff;
+  width: 200px;
+  margin-top: 15px;
+}
+
+.mypage_coupon_menu ul li button.active {
+  padding-bottom: 16px;
+  margin-top: 0;
+  color: #333;
+  font-weight: 600;
+  border: 1px solid #dbdbdb !important;
+  border-bottom: none;
+  height: 60px;
+}
+
+.mypage_coupon_body.body_empty td {
+  padding: 50px 0;
+}
+
+.mypage_point_view {
+  clear: both;
+  border: 2px solid #f0f0f0;
+  margin: 0 auto 50px;
+  width: 65%;
+}
+.mypage_point_view ul {
+  height: 150px;
+  width: 100%;
+  padding: 20px 10px;
+}
+
+.mypage_point_view ul li {
+  float: left;
+  height: 95%;
+  width: 50%;
+  text-align: center;
+  border-right: 1px solid #f0f0f0;
+}
+
+.mypage_point_view ul li:last-child {
+  border-right: none;
+}
+
+.mypage_point_view ul li p {
+  display: block;
+  font-size: 15px;
+  color: #e53e3e;
+  font-weight: 600;
+}
+
+.mypage_point_view ul li img,
+.mypage_point_view ul li p,
+.mypage_point_view ul li span {
+  text-align: center;
+  margin: 0 auto 5px;
+}
+
+.mypage_wish_body table tbody td:first-child input {
+  width: unset;
+}
+
+.mypage_wish_head th,
+.mypage_wish_body td {
+  text-align: center !important;
+}
+
+.mypage_wish_body td img {
+  margin: 0 auto;
+}
+
+.mypage_address_btn {
+  margin-bottom: 20px;
+}
+
+.mypage_address_btn:hover {
+  font-weight: bold !important;
+  cursor: pointer;
+}
+
+.mypage_pagination {
+  width: 100%;
+  position: relative;
+  margin: 50px auto;
+}
+
+.mypage_home > a {
+  display: block;
+  float: right;
+  margin-top: 5px;
+  color: #fff;
+  background-color: #111;
+  font-weight: 400;
+  padding: 5px 10px;
+}
+
+.mypage_gotoseller {
+  display: block;
+  float: right;
+  margin-top: 5px;
+  color: #fff;
+  background-color: #111;
+  font-weight: 400;
+  padding: 5px 10px;
+}
+
+.mypage_home > a:hover,
+.mypage_gotoseller a:hover {
+  font-weight: 600;
+}
+
+.mypage_home_body {
+  margin-bottom: 90px;
+  clear: both;
+}
+
+.mypage_home_body h3 {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.mypage_home_body h3 span {
+  padding-left: 5px;
+  color: #777;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.mypage_home_order_info {
+  margin-bottom: 35px;
+  padding: 45px 0;
+  border: 1px solid #f0f0f0;
+  border-top: 1px solid #dbdbdb;
+  text-align: center;
+}
+
+.mypage_home_order_info > ul {
+  display: inline-block;
+  width: 80%;
+
+  vertical-align: middle;
+}
+
+.mypage_home_order_info > ul li {
+  display: inline-block;
+  width: 20%;
+  min-width: 66px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.mypage_home_order_info > ul li b {
+  display: block;
+  padding: 0 65px 15px 0;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.mypage_home_order_info > ul li strong {
+  display: inline-block;
+  width: 55px;
+  height: 55px;
+  padding: 0;
+  line-height: 52px;
+  color: #ffff;
+  font-size: 18px;
+  text-align: center;
+  vertical-align: middle;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.mypage_home_order_info > ul li i {
+  font-size: 22.5px;
+  font-weight: 600;
+  padding: 10px 0 0 40px;
+}
+
+.mypage_home_order_info > ul li i.xi-arrow-down {
+  display: none;
+}
+
+.mypage_home_order_info > ul li:last-child i {
+  visibility: hidden;
+}
+
+.mypage_home_order_info > ul li b.present {
+  font-weight: 600;
+}
+
+.mypage_home_order_info > ul li strong.present {
+  background-color: #666;
+}
+
+.mypage_home_order_cancel {
+  display: inline-block;
+  width: 19%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.mypage_home_order_cancel ul {
+  display: inline-block;
+  width: 70%;
+}
+
+.mypage_home_order_cancel ul li {
+  padding: 8px 5px 10px 5px;
+  font-size: 12px;
+  text-align: left;
+  font-weight: 400;
+  border-bottom: 1px dotted #bfbfbf;
+}
+
+.mypage_home_order_cancel ul li strong {
+  float: right;
+}
+
+.mypage_home_body h3 {
+  margin-bottom: 10px;
+}
+
+.mypage_home_order_recent th {
+  text-align: center !important;
+}
+
+.mypage_home_order_recent tbody tr:nth-child(odd) td {
+  border-bottom: none !important;
+}
+
+.mypage_home_order_recent tbody tr td:first-child {
+  padding: 15px 30px;
+}
+
+.mypage_home_order_recent
+  tbody
+  tr
+  td
+  span:not(.mypage_home_order_recent tbody tr td:first-child span) {
+  text-align: center;
+}
+
+.mypage_home_order_recent tbody tr td span {
+  display: block;
+  margin: 5px 0;
+}
+
+.mypage_home_order_recent tbody tr td span,
+.mypage_home_order_recent tbody tr td span strong,
+.mypage_home_order_recent tbody tr td span b {
+  font-weight: 400 !important;
+}
+
+.mypage_home_order_recent tbody tr td span strong {
+  margin-right: 5px;
+}
+
+.mypage_home_personal {
+  border-right: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.mypage_home_order_recent tbody tr td:nth-child(5) span {
+  margin: 10px 0;
+}
+
+.mypage_home_recent_od_number {
+  border-bottom: 1px solid #e53e3e;
+  color: #e53e3e;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto 5px;
+  font-weight: 600;
+}
+
+.mypage_home_order_tracking {
+  background-color: #e53e3e;
+  border: 1px solid #e53e3e;
+  padding: 2px 5px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.mypage_home_more_btn {
+  float: right;
+}
+
+.mypage_homer_quote_recent,
+.mypage_homer_point_recent {
+  margin-top: 50px;
+}
+
+.mypage_homer_quote_recent tbody,
+.mypage_homer_point_recent tbody {
+  border-bottom: 1px solid #dedede;
+}
+
+.mypage_homer_quote_recent tbody td,
+.mypage_homer_point_recent tbody td {
+  text-align: center;
+  height: 50px;
+}
+
+.mypage_home_order_empty {
+  height: 270px;
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.mypage_home_order_empty td {
+  text-align: center;
+}
+
+.mypage_order_detail table {
+  margin-top: 75px;
+}
+
+.mypage_order_detail table td span {
+  margin-left: 20px;
+}
+
+.mypage_order_code_btn {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.mypage_order_detail_body td {
+  padding: 0 !important;
+}
+
+.mypage_order_detail_body tr {
+  height: 50px !important;
+}
+
+.mypage_order_detail_body td span {
+  text-align: center;
+  display: block !important;
+  height: unset !important;
+}
+
+.mypage_order_goback_list {
+  width: 175px;
+  margin: 60px auto 0;
+  border: #e53e3e;
+  color: #fff;
+  background-color: #e53e3e;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 14px;
+  display: block;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.mypage_order_goback_list:hover {
+  font-weight: 600;
+}
+
+.mypage_address_base {
+  display: inline-block;
+  font-size: 12.5px;
+  border: 1px solid #ea2f3c;
+  padding: 2.5px 10px;
+  color: #ea2f3c;
+  margin-right: 10px;
+}
+
+.mypage_wish_body .mypage_delivery_address {
+  text-align: left !important;
+  padding: 15px 0 15px 5% !important;
+}
+
+.mypage_address_mobile {
+  display: none;
+}
+
+.mypage_point_mobile {
+  display: none;
+}
+
+/* 모바일 버전 */
+/* 마이페이지 */
+/* 회원정보 */
+
+/* 주문내역 */
+.mypage_order_items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px 20px;
+  margin-bottom: 30px;
+}
+
+.mypage_order_items .track-line {
+  margin-bottom: 10px;
+}
+
+.mypage_order_items .track-line .container {
+  padding: 0;
+}
+
+.mypage_order_items .track-line .container > div:not(#track-line) {
+  width: 95%;
+}
+
+.mypage_order_items .track-line .container #track-line {
+  width: 90%;
+}
+.order_items_names {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  padding: 15px 0;
+  border-bottom: 1px solid #90a1b9;
+}
+
+.order_items_names span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+
+.order_items_names .order_items_number,
+.order_items_names .order_items_date,
+.order_items_names .order_items_pay {
+  margin-bottom: 5px;
+}
+.order_items_name {
+  margin: 5px 0;
+}
+.order_items_name span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.order_items_name p {
+  display: inline-block;
+}
+
+.order_items_names p {
+  display: inline-block;
+}
+
+.order_items_price {
+  margin: 5px 0;
+}
+.order_items_price span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.order_items_price p {
+  display: inline-block;
+}
+
+.order_items_status {
+  margin: 5px 0;
+}
+.order_items_status span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.order_items_status p {
+  display: inline-block;
+}
+
+.mypage_order_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 배송지 관리 */
+.mypage_address_add {
+  width: 100%;
+  height: 30px;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.mypage_address_add button {
+  float: right;
+  width: 90px;
+  height: 30px;
+  font-weight: 400;
+  color: #fff;
+  background-color: #e53e3e;
+}
+
+.mypage_address_mobile ul {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mypage_address_items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px 20px;
+  margin-bottom: 30px;
+}
+
+.address_items_default {
+  width: 100%;
+  height: 26px;
+  margin-bottom: 10px;
+}
+
+.address_items_default > div {
+  display: inline-block;
+  font-size: 12.5px;
+  border: 1px solid #ea2f3c;
+  padding: 2.5px 10px;
+  color: #ea2f3c;
+  margin-right: 10px;
+}
+
+.address_items_receiver span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+
+.address_items_receiver p {
+  display: inline-block;
+}
+
+.address_items_nickname,
+.address_items_receiver,
+.address_items_number {
+  margin-bottom: 5px;
+  width: 100%;
+  height: 21px;
+}
+
+.address_items_nickname span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.address_items_nickname p {
+  display: inline-block;
+}
+
+.address_items_receiver span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.address_items_receiver p {
+  display: inline-block;
+}
+
+.address_items_info span {
+  display: block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+
+.address_items_info p {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.address_items_number {
+  margin: 5px 0;
+}
+.address_items_number span {
+  display: inline-block;
+  margin-right: 5px;
+  color: #90a1b9;
+}
+.address_items_number p {
+  display: inline-block;
+}
+
+.address_items_btns {
+  width: 100%;
+  height: 32px;
+  margin-top: 10px;
+}
+
+.address_items_btns .modify {
+  width: 49%;
+  height: 32px;
+  color: #fff;
+  font-weight: 400;
+  background-color: #111;
+
+  margin-right: 1%;
+}
+.address_items_btns .del {
+  width: 49%;
+  height: 32px;
+  background-color: #e53e3e;
+  color: #fff;
+  font-weight: 400;
+}
+
+.address_items_btns .modify:hover {
+  font-weight: 400;
+  background-color: #71717b;
+}
+.address_items_btns .del:hover {
+  font-weight: 400;
+  background-color: #c0392b;
+}
+
+.mypage_address_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 포인트 */
+.mypage_wishlist_mobile {
+  display: none;
+}
+
+.mypage_point_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mypage_point_mobile {
+  width: 98%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.mypage_point_items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+}
+
+.point_items_date {
+  margin: 5px 0;
+  height: 21px;
+}
+.point_items_date span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.point_items_date p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.point_items_content {
+  margin: 5px 0;
+  height: 21px;
+}
+.point_items_content span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.point_items_content p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.point_items_receive {
+  margin: 5px 0;
+  height: 21px;
+}
+.point_items_receive span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.point_items_receive p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.point_items_used {
+  margin: 5px 0;
+  height: 21px;
+}
+.point_items_used span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.point_items_used p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.point_items_due {
+  margin: 5px 0;
+  height: 21px;
+}
+.point_items_due span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.point_items_due p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+/* 쿠폰 */
+.mypage_coupon_used_mobile,
+.mypage_coupon_available_mobile {
+  display: none;
+}
+
+.mypage_coupon_available_no_items,
+.mypage_coupon_used_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mypage_coupon_available_mobile,
+.mypage_coupon_used_mobile {
+  width: 98%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.mypage_coupon_items_available,
+.mypage_coupon_items_used {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  margin: 0 0 30px;
+  padding: 10px;
+}
+
+.coupon_items_img {
+  width: 100%;
+  height: 50px;
+  margin: 5px 0;
+  position: relative;
+}
+
+.coupon_items_benefit {
+  width: 100%;
+  height: 21px;
+  position: relative;
+}
+
+.coupon_items_benefit span {
+  display: inline-block;
+  color: #90a1b9;
+}
+
+.coupon_items_benefit p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.coupon_items_minimum {
+  width: 100%;
+  height: 21px;
+  position: relative;
+}
+
+.coupon_items_minimum span {
+  display: inline-block;
+  color: #90a1b9;
+}
+
+.coupon_items_minimum p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.coupon_items_expired {
+  width: 100%;
+  height: 21px;
+  position: relative;
+}
+
+.coupon_items_expired span {
+  display: inline-block;
+  color: #90a1b9;
+}
+
+.coupon_items_expired p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.coupon_items_date {
+  width: 100%;
+  height: 21px;
+  position: relative;
+}
+
+.coupon_items_date span {
+  display: inline-block;
+  color: #90a1b9;
+}
+
+.coupon_items_date p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+/* 찜리스트 */
+.mypage_wishlist_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mypage_wishlist_mobile {
+  width: 98%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.mypage_wishlist_items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+  margin-bottom: 30px;
+}
+
+.wishlist_item_chk {
+  margin: 5px 0;
+  height: 21px;
+}
+
+.wishlist_item_img {
+  margin: 5px 0;
+  height: 100%;
+}
+
+.wishlist_item_name {
+  margin: 5px 0;
+  height: 100%;
+}
+
+.wishlist_item_name span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.wishlist_item_name p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.wishlist_item_brand {
+  margin: 5px 0;
+  height: 100%;
+}
+.wishlist_item_brand span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.wishlist_item_brand div {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.wishlist_item_cnt {
+  margin: 5px 0;
+  height: 21px;
+}
+.wishlist_item_cnt span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.wishlist_item_cnt p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.wishlist_item_date {
+  margin: 5px 0;
+  height: 21px;
+}
+.wishlist_item_date span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.wishlist_item_date p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+/* 마이페이지 메인 견적 */
+.mypage_quote_no_items {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mypage_home_quote_recent_mobile {
+  width: 98%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.mypage_quote_items {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+  margin-bottom: 30px;
+}
+
+.quote_items_name {
+  margin: 5px 0;
+  width: 100%;
+  height: 21px;
+}
+
+.quote_items_name span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.quote_items_name p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.quote_items_part_request {
+  margin: 5px 0;
+  width: 100%;
+  height: 21px;
+}
+
+.quote_items_part_request span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.quote_items_part_request p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.quote_items_part_order {
+  margin: 5px 0;
+  width: 100%;
+  height: 21px;
+}
+
+.quote_items_part_order span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.quote_items_part_order p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.quote_items_date {
+  margin: 5px 0;
+  width: 100%;
+  height: 21px;
+}
+
+.quote_items_date span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.quote_items_date p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.quote_items_status {
+  margin: 5px 0;
+  width: 100%;
+  height: 21px;
+}
+
+.quote_items_status span {
+  display: inline-block;
+  color: #90a1b9;
+}
+.quote_items_status p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.mypage_order_mobile {
+  display: none;
+}
+
+.mypage_order_detail_table {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mypage_order_detail_mobile {
+  display: none;
+}
+
+.mypage_order_detail_back_btn {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  margin: 30px 0 40px;
+}
+
+.mypage_order_detail_back_btn a,
+.mypage_order_detail_back_btn button {
+  width: 175px;
+  margin: 60px auto 0;
+  border: #e53e3e;
+  color: #fff;
+  background-color: #e53e3e;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 14px;
+  display: block;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.mypage_order_detail_back_btn a:hover {
+  background-color: #c0392b;
+}
+
+.order_detail_last {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 30px;
+}
+
+.order_detail_last span a {
+  display: flex;
+  justify-content: center;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+}
+
+@media (max-width: 970px) {
+  .mypage_address_table {
+    display: none;
+  }
+
+  .mypage_address_mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 820px) {
+  .mypage_order_search {
+    height: 130px;
+  }
+
+  .mypage_order_search label {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .mypage_order_search input {
+    width: calc(100% - 60px);
+  }
+
+  .mypage_order_table {
+    display: none;
+  }
+
+  .mypage_order_mobile {
+    display: block;
+  }
+
+  .mypage_point_table {
+    display: none;
+  }
+
+  .mypage_point_mobile {
+    display: block;
+  }
+
+  .mypage_coupon_menu ul li {
+    width: 50%;
+  }
+
+  .mypage_coupon_menu ul li button {
+    width: 100%;
+  }
+
+  .mypage_wishlist_mobile {
+    display: block;
+  }
+
+  .mypage_wishlist_table {
+    display: none;
+  }
+
+  .mypage_coupon_table_used,
+  .mypage_coupon_table_available {
+    display: none;
+  }
+
+  .mypage_coupon_used_mobile,
+  .mypage_coupon_available_mobile {
+    display: block;
+  }
+
+  .mypage_home_order_recent {
+    display: none;
+  }
+
+  .mypage_home_order_info > ul {
+    width: 100%;
+  }
+
+  .mypage_home_order_info > ul li {
+    width: 25%;
+    position: relative;
+  }
+
+  .mypage_home_order_info > ul li b {
+    padding: 0;
+    margin-bottom: 10px;
+  }
+
+  .mypage_home_order_info > ul li i {
+    padding: 0;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translate(0, -50%);
+  }
+
+  .mypage_order_detail_table {
+    display: none;
+  }
+
+  .mypage_order_detail_mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 650px) {
+  .mypage_menu {
+    overflow-x: scroll;
+    width: 100%;
+  }
+
+  .mypage_en .mypage_menu {
+    height: 80px;
+  }
+
+  .mypage_en .mypage_menu ul {
+    width: fit-content !important;
+  }
+
+  .mypage_menu ul {
+    display: flex;
+    width: 100%;
+  }
+
+  .mypage_menu ul li {
+    float: unset;
+    padding: 0 7.5px;
+  }
+
+  .mypage_content table.mypage_info_table th {
+    width: 150px;
+  }
+
+  .mypage_info_ex_cont {
+    text-align: center;
+  }
+
+  .mypage_content table.mypage_info_table td {
+    width: calc(100% - 150px);
+  }
+
+  .mypage_content table.mypage_info_table td input {
+    width: 95% !important;
+  }
+
+  .mypage_point_view {
+    width: 95%;
+  }
+}
+
+@media (max-width: 600px) {
+  .mypage_home_order_info > ul li {
+    width: 100%;
+    margin-bottom: 20px;
+    height: 100px;
+  }
+
+  .mypage_home_order_info > ul li:last-child {
+    height: 75px;
+  }
+
+  .mypage_home_order_info {
+    padding: 10px 0;
+  }
+
+  .mypage_home_order_info > ul li i.xi-arrow-right {
+    display: none;
+  }
+
+  .mypage_home_order_info > ul li i.xi-arrow-down {
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 85%);
+  }
+}
+
+.mypage_order_detail_mobile {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mypage_order_detail_lists {
+  width: 94%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+  margin-bottom: 30px;
+  padding: 30px 20px 10px;
+}
+
+.mypage_order_detail_lists li {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.mypage_order_detail_lists li span {
+  display: inline-block;
+  color: #90a1b9;
+}
+
+.mypage_order_detail_lists li p {
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.mypage_order_detail_lists li .order_detail_listS_btns {
+  margin-top: 20px;
+}
+
+.mypage_order_detail_lists li .mypage_purchase_receipt_btn {
+  width: 170px;
+  height: 30px;
+  font-size: 12px;
+  background-color: #fff;
+  border: 1px solid #999;
+  border-radius: 5px;
+}

@@ -1,0 +1,195 @@
+/* 메인_대시보드 main_dashboard */
+.main_container {
+  position: relative;
+  width: 97.5%;
+  height: 100%;
+  margin: 0 auto;
+  max-width: 1450px;
+  margin-bottom: 40px;
+}
+@media (max-width: 1460px) {
+  .main_container {
+    max-width: 1300px;
+  }
+}
+@media (max-width: 1400px) {
+  .main_container {
+    max-width: 93.3%;
+  }
+}
+
+.main_container .main_tp {
+  width: 99%;
+  height: 12.5%;
+  position: relative;
+  display: flex;
+  margin: 0 0 15px;
+}
+
+.main_container .bx_indicator {
+  flex: 1;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  margin: 0 1.5%;
+  padding: 20px;
+  position: relative;
+  height: 125px;
+  margin-top: 20px;
+  background-color: #fff;
+}
+
+.bx_indicator h4 {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #444;
+  font-size: 15px;
+}
+
+.main_container .bx_indicator p {
+  position: absolute;
+}
+
+.main_container .bx_indicator p:first-of-type {
+  font-size: 1.25rem;
+  letter-spacing: 0.25rem;
+  top: 30px;
+  left: 10px;
+  font-weight: bold;
+}
+
+.main_container .bx_indicator p:nth-of-type(2) {
+  font-size: 13.5px;
+  left: 10px;
+  top: 80px;
+}
+
+.main_container .bx_indicator p:last-child {
+  font-size: 13.5px;
+  right: 10px;
+  top: 80px;
+}
+
+.main_container .main_md {
+  width: 102%;
+  height: 400px;
+  position: relative;
+  display: flex;
+  padding-bottom: 20px;
+}
+
+.main_container .main_lft {
+  position: relative;
+  flex: 3;
+}
+
+.main_container .main_lft h3,
+.main_container .main_rt h3 {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  width: fit-content;
+  height: fit-content;
+  margin: 1.5% 20px 10px;
+}
+
+.main_container .main_rt h3 {
+  margin: 1.5% 20px 35px;
+}
+.main_container .main_lft h3 {
+  flex: 15;
+}
+
+.main_container .main_rt {
+  position: relative;
+  flex: 2;
+}
+
+.main_container .main_lft > .chart_frame,
+.main_container .main_rt > .chart_frame {
+  position: relative;
+  width: 90%;
+  height: 80%;
+  margin: 20px;
+  background-color: #fff;
+}
+
+.main_container .main_lft > div button,
+.main_container .main_rt > div button {
+  flex: 1;
+  background-color: #e53e3e;
+  color: #fff;
+  padding: 8px 13px;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.main_container .main_lft > div button:hover,
+.main_container .main_rt > div button:hover {
+  background-color: #f56565;
+}
+
+.main_container .main_lft > div button:first-of-type {
+  margin-right: 10px;
+}
+
+.main_container .main_btm {
+  width: 100%;
+  height: 40%;
+  position: relative;
+}
+.main_container .main_btm h3 {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  width: fit-content;
+  height: fit-content;
+  margin: 20px 10px;
+  flex: 9;
+}
+.main_container .main_btm .btm_title {
+  display: flex;
+}
+
+.main_container .main_btm button {
+  font-size: 13.5px;
+  font-weight: bold;
+  margin-right: 2%;
+}
+.main_container .main_btm .tableWrap {
+  width: 98%;
+  border: 5px solid #272953;
+}
+
+.main_container .main_btm table {
+  width: 98%;
+  margin: 15px auto;
+}
+
+.main_container .main_btm table thead {
+  font-size: 13.5px;
+  background-color: #272953;
+  width: 100%;
+  height: 45px;
+  color: #fff;
+}
+.main_container .main_btm table tbody {
+  text-align: center;
+  font-size: 13.5px;
+}
+.main_container .main_btm table tbody tr {
+  border-top: 1px solid #ccc;
+}
+.main_container .main_btm table tbody tr:last-child {
+  border-bottom: 1px solid #ccc;
+}
+
+.main_container .main_btm table tbody tr td {
+  padding: 15px 0;
+}
+
+.earning_chart {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}

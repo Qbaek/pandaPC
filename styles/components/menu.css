@@ -1,0 +1,135 @@
+#category_wrap {
+  width: 100%;
+  height: 100%;
+  min-height: 800px;
+  position: relative;
+}
+
+#category_wrap > div {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+}
+
+.category_major,
+.category_middle,
+.category_minor {
+  float: left;
+  height: 750px;
+  overflow: hidden;
+  overflow-y: scroll;
+}
+
+.category_major,
+.category_minor {
+  width: 22%;
+}
+
+.category_middle {
+  width: calc(100% - 44%);
+}
+
+.category_major p,
+.category_middle p,
+.category_minor p {
+  width: fit-content;
+  display: inline-block;
+}
+
+.category_middle p,
+.category_minor p {
+  width: calc(100% - 22px);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.category_major ul,
+.category_middle {
+  border-right: 1px solid #edeff2;
+}
+
+.category_major ul,
+.category_minor ul {
+  margin-top: 50px;
+}
+
+.category_major ul li.active {
+  padding: 8px 16px;
+  background-color: #e7e8e9;
+  border-left: 2px solid #e53e3e;
+  font-weight: 500;
+}
+
+.category_major ul li {
+  padding: 8px 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.category_middle {
+  padding: 50px 40px;
+}
+
+.category_middle_tit nav {
+  margin-bottom: 20px;
+}
+
+.category_middle_tit nav em {
+  display: inline-block;
+  margin: 0 7.5px;
+}
+
+.category_middle_tit nav strong {
+  font-weight: 400;
+}
+
+.category_middle_tit h3 {
+  line-height: 1.25;
+  font-size: 26px;
+  letter-spacing: -0.2px;
+  color: #14181f;
+  margin-bottom: 30px;
+}
+
+.category_middle_lists li {
+  float: left;
+  width: 50%;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.category_middle_lists li.active {
+  background-color: #e7e8e9;
+  border-left: 2px solid #e53e3e;
+  font-weight: 500;
+}
+
+.category_minor ul li {
+  padding: 8px 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.category_middle_lists li > img {
+  display: inline-block;
+  float: left;
+  width: 17px;
+  height: 18px;
+
+  margin-right: 7.5px;
+}
+
+.category_middle_lists li a img,
+.category_major li a img,
+.category_minor li a img {
+  display: inline-block;
+  border: #e53e3e;
+  width: 17px;
+  height: 17px;
+  float: right;
+  filter: invert(30%) sepia(92%) saturate(4330%) hue-rotate(342deg)
+    brightness(101%) contrast(86%);
+}

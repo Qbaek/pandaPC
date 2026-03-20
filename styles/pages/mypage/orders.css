@@ -1,0 +1,283 @@
+@import url(https://fonts.googleapis.com/earlyaccess/notosanskr.css);
+
+.order-header,
+.order-Header__box {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-Header__box,
+.order-detail-header {
+  width: 700px;
+  height: 120px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  font-weight: var(--chakra-fontWeights-semibold);
+}
+.order-Header__search,
+.order-Header__date {
+  width: 600px;
+  text-align: center;
+}
+.order-Header__search {
+  margin-bottom: 10px;
+}
+
+.order-Header__search__right input {
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+.order-Header__search__right,
+.order-Header__date__right {
+  width: 450px;
+}
+.order-Header__search,
+.order-Header__date,
+.order-Header__search__right,
+.order-Header__date__right {
+  display: flex;
+  justify-content: space-between;
+}
+.order-Header__date__right button {
+  width: 70px;
+  margin-right: 5px;
+}
+.order-Header__date__calendar {
+  /* width:0!important; */
+  width: 120px !important;
+  padding: 3px 0px;
+  margin-left: 2px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.order_view_cal {
+  width: 300px;
+  padding-inline-end: var(--chakra-space-4);
+  height: var(--chakra-sizes-10);
+  border-radius: var(--chakra-radii-md);
+  border: 1px solid;
+}
+
+.order-detail-header {
+  font-weight: 400;
+  align-items: flex-start !important;
+  justify-content: space-around !important;
+  padding: 20px 15px;
+  height: 80px;
+}
+.order-detail-header-textbox {
+  width: 500px !important;
+  display: grid;
+  grid-template-columns: 0.3fr 0.6fr 0.8fr;
+}
+.order-detail-header-btns {
+  height: 20px;
+  padding: 5px 10px;
+  background-color: #fff !important;
+  font-size: 12px !important;
+  border: 1px solid gray;
+  margin: 0 5px;
+}
+.order-deatil__payinfo-box {
+  width: 700px;
+  margin: 20px 0px;
+}
+.order-deatil__payinfo-title {
+  width: 100%;
+  margin-top: 10px;
+  font-size: 20px;
+  border-bottom: 1px solid black;
+  padding-bottom: 5px;
+}
+.order-deatil__payinfo-contents {
+  width: 100% !important;
+  display: grid;
+  grid-template-columns: 1fr 3fr 2fr;
+  padding: 10px 0px;
+  border-bottom: 1px solid #ccc;
+}
+.order-deatil__back {
+  width: 100px;
+  height: 35px;
+  margin: 20px 0px;
+  font-weight: var(--panda-main-font-weight);
+  background-color: var(--panda-main-color);
+  border-radius: 5px;
+  color: white !important;
+  font-size: 15px;
+}
+
+/* =========== */
+.order-list__table-header {
+  height: 50px;
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+  font-size: 13px !important;
+  background-color: #f9f9f9;
+  border-top: 1px solid black;
+}
+
+.order-list__item {
+  font-family: "Noto Sans KR", sans-serif;
+  border-top: none;
+  border-bottom: 1px solid var(--chakra-colors-gray-100) !important;
+  font-size: 12px;
+}
+.order-list__item-box {
+  height: 20px !important;
+  margin-top: 10px;
+}
+.order-list__item-container {
+  width: 750px;
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+}
+
+.order-list__cart-header {
+  width: 700px;
+  border-bottom: 1px solid black !important;
+  text-align: center;
+}
+
+.order-list__cart-container,
+.order-list__cart-header {
+  width: 750px;
+  display: grid;
+}
+.order-list__cart-container,
+.order-list__cart-header {
+  grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+}
+.order-list__cart-item {
+  width: 100%;
+  height: 30px;
+  text-align: center !important;
+}
+.order-list__cart-price {
+  width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 20px;
+}
+.order-list__shipping-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 24px;
+  width: 80px;
+  color: white;
+  background-color: #555555;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.order-list__shipping-box:hover {
+  background-color: var(--panda-main-color);
+}
+.order-list__cart-info {
+  width: 100%;
+  padding: 0px 30px;
+}
+.order-list__cart-item {
+  position: relative;
+}
+.order-list__cart-info-container {
+  position: absolute;
+  top: 5px;
+  height: 120px;
+  border-right: 1px solid #eee;
+}
+.order-list__item {
+  font-family: "Noto Sans KR", sans-serif;
+  border-top: none;
+  border-bottom: 1px solid var(--chakra-colors-gray-100) !important;
+  font-size: 12px;
+  padding-top: 10px;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container > div:not(#track-line) {
+  height: 15px;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.tab-circle-container {
+  position: relative;
+  height: 100%;
+  width: 25%;
+  float: left;
+}
+
+.tab-circle {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 20px;
+  margin: 0 auto;
+  overflow: hidden;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.tab-circle-container span {
+}
+
+#track-line {
+  width: 85%;
+  height: 33px;
+  margin: 0 auto;
+}
+
+#track-line div {
+  width: 25%;
+  float: left;
+  height: 100%;
+  position: relative;
+}
+
+#track-line span {
+  color: #333;
+  font-size: 12px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.track-line .tab-circle-container .active {
+  color: #fff;
+  width: 35px;
+  height: 35px;
+  right: -6px;
+  line-height: 2.5;
+  z-index: 10;
+}
+
+.track-line .tab-circle-container .ordering,
+.track-line .tab-circle-container .shipping,
+.track-line .tab-circle-container .delivery,
+.track-line .tab-circle-container .completion {
+  height: 100%;
+  z-index: 5;
+}
+
+.track-line .tab-circle-container .ordering {
+  border-radius: 10px 0 0 10px;
+}
+
+.track-line .tab-circle-container .completion {
+  border-radius: 0 10px 10px 0;
+}

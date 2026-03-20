@@ -1,0 +1,74 @@
+/* 견적 그리드 */
+.base_container {
+  display: block;
+  width: 100%; /* 브라우저 크기에 맞게 */
+  max-width: 1400px; /* 최대는 1400px까지만 */
+  margin: 0 auto; /* 가운데 정렬 */
+  padding: 0 -0.5%;
+}
+
+@media (max-width: 1460px) {
+  .base_container {
+    padding: 0 4.5%;
+  }
+}
+/* 견적 공통 도표 */
+.quote_request_option_btns {
+  max-width: 1173px; /* 그리드와 동일한 너비 */
+  margin-bottom: 15px;
+  margin-top: 47px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quote_request_option_keys {
+  display: flex;
+  justify-content: space-around;
+  width: 180px;
+}
+
+/* 회전 아이콘, +, - 추가 4개 */
+
+/* 템플릿 다운로드, 파일 업로드 버튼 */
+.inventory_upload_btn_rt {
+  display: flex;
+  align-items: center;
+}
+
+.inventory_upload_btn_rt button,
+.inventory_upload_btn_rt a {
+  background-color: #fc8181;
+  border: 1px solid #fc8181;
+  color: #fff;
+  padding: 5px;
+  font-size: 13.5px;
+  margin-left: 7.5px;
+  border-radius: 5px;
+}
+
+.inventory_upload_btn_rt a:hover,
+.inventory_upload_btn_rt button:hover {
+  background-color: #f56565;
+}
+
+.inventory_grid_wrapper {
+  display: block;
+  width: 100%; /* 부모 컨테이너 전체 */
+  max-width: 1400px; /* 필요 시 최대폭 제한 */
+  margin: 0 auto; /* 가운데 정렬 */
+}
+@media (max-width: 1320px) {
+  .inventory_grid_wrapper {
+    overflow-x: auto;
+  }
+}
+.inventory_grid_area {
+  width: 100%;
+  max-width: 1173px;
+  margin-bottom: 20px;
+}
+.inventory_grid_button {
+  margin: 0 auto; /* 가운데 정렬 */
+  display: flex !important;
+}

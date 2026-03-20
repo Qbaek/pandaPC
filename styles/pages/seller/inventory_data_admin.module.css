@@ -1,0 +1,211 @@
+/* 재고 등록 페이지 시작 */
+.inventory_upload_btn {
+  display: flex; /* float 대신 flex 사용 */
+  justify-content: space-between;
+  gap: 20px; /* 좌우 간격 */
+  margin-bottom: 30px;
+}
+
+.inventory_upload_btn_lft .category-search {
+  margin: 0;
+}
+
+.inventory_upload_btn_lft label {
+  margin-right: 10.5px;
+}
+.inventory_upload_btn_lft label span.chakra-checkbox__control {
+  border: 1px solid #ccc !important;
+}
+
+.inventory_upload_btn_lft .category-search select.category-search-select-box {
+  width: 150px;
+  margin-left: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0 5px;
+}
+
+.inventory_upload_btn_lft {
+  flex: 0 0 60%; /* 왼쪽 60% */
+  border: 1px solid #ccc;
+  border-radius: 7.5px;
+  padding: 15px;
+}
+.inventory_upload_btn_left_box {
+  width: 60%;
+  float: left;
+  border: 1px solid #ccc;
+  border-top-left-radius: 7.5px;
+  border-top-right-radius: 7.5px;
+  border-bottom-left-radius: 7.5px;
+  border-bottom-right-radius: 7.5px;
+  height: 100px;
+  position: relative;
+  padding: 15px;
+}
+
+.inventory_upload_btn_left_box_chk {
+  width: 60%;
+  float: left;
+  border: 1px solid #ccc;
+  border-top-left-radius: 7.5px;
+  border-top-right-radius: 7.5px;
+  border-bottom-left-radius: 7.5px;
+  border-bottom-right-radius: 7.5px;
+  height: 100px;
+  position: relative;
+  padding: 15px;
+}
+
+.inventory_upload_btn_rt {
+  flex: 0 0 35%; /* 오른쪽 35% */
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.inventory_upload_btn_rt button,
+.inventory_upload_btn_rt a {
+  background-color: #fc8181;
+  border: 1px solid #fc8181;
+  color: #fff;
+  padding: 5px;
+  font-size: 13.5px;
+  margin-left: 7.5px;
+  border-radius: 5px;
+}
+
+.inventory_upload_btn_rt a:hover,
+.inventory_upload_btn_rt button:hover {
+  background-color: #f56565;
+}
+
+.inventory_upload_btn_tp_selected {
+  width: 120px;
+  float: right;
+  margin-bottom: 10px;
+}
+
+.inventory_upload_btn_btm_right {
+  float: right;
+  clear: both;
+}
+
+.inventory_upload_btn_btm_left {
+  float: left;
+  clear: both;
+}
+
+.inventory_upload_btn_undo:hover,
+.inventory_upload_btn_redo:hover {
+  background-color: #f1948a !important;
+}
+
+.inventory_upload_btn_plus:hover,
+.inventory_upload_btn_minus:hover {
+  background-color: #85c1e9 !important;
+}
+
+.category_search {
+  display: flex;
+  justify-content: space-between; /* 왼쪽/오른쪽 끝으로 배치 */
+  align-items: center; /* 세로 가운데 정렬 */
+  height: 35px;
+}
+/* 검색바 */
+
+.search_container {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  min-height: 50px !important;
+  background-color: #fff;
+  z-index: 50;
+}
+
+.search_container_box {
+  margin: 50px auto;
+  padding: 5px 10px;
+  width: 100%;
+  height: 100%;
+  max-width: 810px !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex; /* 가로 배치 */
+  align-items: center; /* 세로 가운데 정렬 */
+  gap: 8px; /* 요소 사이 여백 */
+}
+
+.search_container_input {
+  flex: 1; /* 남는 공간 다 차지 */
+  width: auto; /* 고정값 제거 */
+  max-width: none; /* 제한 해제 */
+}
+
+/* 상태값 선택하는 것 */
+.seller_radio_container {
+  margin: 25px auto;
+  width: 100%;
+  clear: both;
+  height: 40px;
+  max-width: 810px !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 49;
+  position: relative;
+  margin-top: 15px;
+}
+
+.seller_radio_container > div {
+  width: 100%;
+  height: 100%;
+}
+
+.seller_radio_container label {
+  display: block;
+  width: 20%;
+  height: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  float: left;
+  position: relative;
+  cursor: pointer;
+}
+
+.seller_radio_container :global(.chakra-radio__control) {
+  border-radius: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.seller_radio_container :global(.chakra-radio__control[data-checked]) {
+  background-color: #000 !important;
+}
+
+/* 공통 스타일 */
+.seller_radio_container :global(.chakra-radio__label) {
+  z-index: 3;
+  position: relative;
+  color: #111;
+  font-size: 15px;
+  display: block;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* 선택된 상태 */
+.seller_radio_container :global(.chakra-radio__label[data-checked]) {
+  color: #fff !important;
+}
+
+.seller_radio_container :global(label .chakra-radio__control::before) {
+  display: none;
+}
+
+.seller_radio_container :global(.chakra-radio__control:focus),
+.seller_radio_container :global(.chakra-radio__control[data-focus]),
+.seller_radio_container :global(label:focus-visible),
+.seller_radio_container :global(label:focus) {
+  box-shadow: none !important;
+  outline: none !important;
+}

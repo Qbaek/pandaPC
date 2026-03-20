@@ -1,0 +1,1605 @@
+@media (max-width: 1460px) {
+  .mallview_info_content {
+    width: 100% !important;
+  }
+
+  .mall_view {
+    padding: 0 5%;
+  }
+
+  .quote_list_detail .center-body {
+    padding: 0 !important;
+  }
+
+  .cart_order_view_content {
+    padding: 0 5%;
+  }
+  .quote_tit_area {
+    padding: 0 5%;
+  }
+
+  .detail_area {
+    padding: 0 !important;
+  }
+  .mypage section.idx_logo {
+    padding: 0 0 1rem !important;
+  }
+
+  .quote_request_body .center-body,
+  .quote_request_file_body,
+  .quote_content_body {
+    padding: 0 5%;
+  }
+
+  .quote_request_file_body {
+    width: 100%;
+  }
+
+  .quote_request_table {
+    padding: 0 5%;
+  }
+
+  .mypage_content_en {
+    padding: 0 !important;
+  }
+
+  .quote_content {
+    padding: 0 5%;
+  }
+
+  .quote_request_body .center-body {
+    min-height: 400px;
+  }
+
+  .quote_list_detail {
+    padding: 0 5%;
+  }
+
+  .estimate-detail__body .estimate-detail__body .flex-between {
+    width: 100%;
+  }
+
+  .center-body {
+    padding: 0 3%;
+  }
+
+  .search_container {
+    padding: 0 3%;
+  }
+
+  .mallCategory_wrap {
+    padding: 0 5%;
+    width: 100%;
+  }
+  #category_wrap {
+    padding: 0 5%;
+  }
+
+  .market_wrap {
+    padding: 0 5%;
+  }
+}
+
+@media (max-width: 1460px) {
+  .mall_view {
+    /* padding: 0 5%; */
+  }
+
+  .base_container {
+    max-width: 100%;
+  }
+
+  .order_container {
+    max-width: 100%;
+  }
+
+  .quote_menu {
+    padding: 0 5%;
+  }
+
+  .quote_menu_seller {
+    padding: 0 5%;
+  }
+}
+
+@media (max-width: 1300px) {
+  .mallview_info_box {
+    width: 40%;
+    margin: 0 30px;
+  }
+
+  .mallview_info_content ul h2,
+  .mallview_info_content ul span:nth-child(2) {
+    font-size: 12px;
+  }
+
+  .mallview_info_content ul li span:first-child {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .top-bar {
+    padding: 1.25rem 3% 0;
+    width: 100%;
+  }
+}
+
+/* 기본 및 tablet 가로 */
+@media (max-width: 1024px) {
+  /*  전체 body width 기본값 해제 */
+  .top-bar {
+    width: 100%;
+  }
+
+  .menu_category {
+    width: 100%;
+  }
+
+  .menu_category_major {
+    width: 100%;
+  }
+
+  .base_container {
+    width: 100%;
+  }
+
+  .order_container {
+    width: 100%;
+  }
+
+  .affiliate_img {
+    padding: 2.5rem;
+  }
+
+  .center-body,
+  .parent {
+    display: block !important;
+  }
+
+  .center-body {
+    width: 100%;
+  }
+
+  .parent {
+    width: 100% !important;
+    background-color: transparent !important;
+    height: 150px;
+    margin-bottom: 20px;
+  }
+
+  .parent h4 {
+    float: left;
+    width: 30%;
+    background-color: #e53e3e;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+  }
+
+  .center-nav {
+    position: relative;
+    float: left;
+    top: 0;
+    width: 70%;
+    height: 100%;
+    display: block;
+  }
+
+  .center-nav > div {
+    display: block !important;
+    width: 100%;
+    height: 100%;
+  }
+
+  .center-nav > div span.cursor {
+    display: block;
+    width: 45%;
+    float: left;
+    margin: 1% 1%;
+  }
+
+  .center-body_list {
+    width: 100%;
+  }
+
+  .center-search {
+    width: 100%;
+  }
+
+  .center-board_list {
+    width: 100%;
+  }
+
+  .view-box {
+    width: 97.5%;
+    margin: 0 auto;
+  }
+
+  .center-board_list .flex-between {
+    width: 100% !important;
+  }
+
+  .center-board_list_detail {
+    width: 100%;
+  }
+
+  .order-body_list {
+    width: 100%;
+  }
+
+  .children {
+    width: 100%;
+  }
+
+  /* 테블릿 네비 바 */
+  .menu-bar {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 72px;
+    z-index: 500;
+    background-color: rgba(0, 0, 0);
+  }
+
+  .menu-bar ul {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .menu-bar ul li {
+    flex: 1;
+    text-align: center;
+  }
+
+  .menu-bar ul li a,
+  .menu-bar ul li button {
+    display: block;
+    color: #fff;
+    font-size: 15px;
+    padding: 25px 0;
+  }
+
+  .menu-bar ul li a span,
+  .menu-bar ul li button span {
+    display: inline-block;
+    margin-right: 5px;
+    font-size: 15px;
+  }
+
+  .menu-bar ul li button {
+    display: inline-block;
+  }
+
+  /* 네비바 카테고리 메뉴 */
+  .menu_category {
+    min-height: none;
+  }
+
+  .menu_category_major {
+    width: 100%;
+    clear: both;
+  }
+
+  .menu_category_middle {
+    clear: both;
+    border-top: 1px solid #ddd;
+    width: 95% !important;
+    margin: 0 auto;
+  }
+  /* 
+    .menu_category_minor {
+      width: 50%;
+      float: left;
+    } */
+
+  .menu_category_minor-child {
+    width: 100%;
+  }
+
+  /* 판다파츠 소개 페이지 */
+  .introLeft {
+    width: 100%;
+    height: 50%;
+  }
+
+  .introLeft_ex {
+    position: relative;
+    top: unset;
+    left: unset;
+    transform: none;
+    width: unset;
+    padding-top: 7.5%;
+  }
+
+  .intro_id {
+    display: block;
+  }
+
+  .introLeft_ex > div {
+    margin: 0 auto;
+  }
+  .introRight {
+    height: 45%;
+  }
+
+  .introRight img {
+    height: 100%;
+    margin: 0 auto;
+  }
+
+  .panda-intro_estimate_wrap_ex h4,
+  .panda-intro_search_tp > h4,
+  .introLeft_ex h4 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .panda-intro_estimate_wrap_ex span,
+  .panda-intro_search_tp > span,
+  .introLeft_ex > span {
+    font-size: 14.5px;
+    text-align: center;
+  }
+  .panda-intro_estimate_wrap_ex a {
+    font-size: 15px;
+    padding: 15px 50px;
+  }
+
+  .panda-intro_search_tp {
+    width: 100%;
+  }
+
+  .panda-intro_search_btm {
+    overflow-x: scroll;
+  }
+
+  .panda-intro_search_btm ul {
+    width: 200%;
+  }
+
+  .introLeft_ex > div p {
+    font-size: 13.5px;
+  }
+  .introLeft_ex > div {
+    margin-bottom: 10px;
+  }
+
+  .panda-intro_search_tp > div > p {
+    font-size: 13.5px;
+  }
+
+  .center-body,
+  .parent {
+    display: block !important;
+  }
+
+  .affiliate_img {
+    padding: 1.5rem;
+  }
+
+  div.sign {
+    width: 90%;
+    padding: 58px 20px 50px;
+  }
+
+  .parent h4 {
+    padding: 0 9%;
+  }
+
+  .mypage-body_table {
+    width: 97.5%;
+    margin: 0 auto;
+  }
+
+  .mypage-body_table_list {
+    width: 97.5%;
+    margin: 0 auto;
+  }
+
+  .order-Header__box,
+  .order-detail-header {
+    width: 100%;
+  }
+
+  .order-deatil__payinfo-box,
+  .order-detail-header-textbox {
+    width: 100% !important;
+  }
+
+  .order-detail-header {
+    width: 100% !important;
+    height: 150px;
+    font-size: 13.5px;
+  }
+
+  .order-detail-header-textbox {
+    display: block;
+  }
+
+  .mypage-body_table_list thead th {
+    font-size: 13px;
+  }
+
+  .order-deatil__payinfo-contents {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  /*  고객센터 검색창 */
+  .search-input-box input {
+    width: 65%;
+  }
+
+  .eastimate-list_nav-box {
+    padding-left: 7.5%;
+  }
+
+  .center-nav > div span {
+    height: 15%;
+  }
+
+  .modify_info {
+    margin: 0 auto;
+    width: 500px !important;
+  }
+
+  /*몰카테고리 */
+  .mall_view {
+    width: 100% !important;
+  }
+
+  .mallview_ad {
+    width: 100%;
+  }
+
+  .mallCategory_wrap {
+    width: 100%;
+  }
+
+  .mallCategory-list_container.grid .mallCategory-list_wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .mallCategory-info__box-info > div {
+    width: 80%;
+    text-overflow: ellipsis;
+  }
+
+  .mallCategory-info__box-info > div {
+    font-size: 12px;
+  }
+
+  .mallCategory-grid_product_link > a {
+    width: 280px;
+  }
+
+  .category-menu .swiper-wrapper .swiper-slide a {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  /*  몰카테고리 */
+  .mallCategory-nav > nav {
+    margin-left: 15px;
+  }
+
+  .mallview_info {
+    display: block !important;
+  }
+
+  .mallview_info_img {
+    align-items: flex-start !important;
+  }
+
+  .mallview_info_box {
+    width: 97%;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .mallview_pd_img {
+    max-width: 95%;
+    max-height: auto;
+    margin: 0 auto;
+  }
+
+  .mallview_sheet {
+    width: 100%;
+    height: fit-content;
+    margin-bottom: 30px !important;
+  }
+
+  .mallview_sheet p {
+    width: 95%;
+    margin: 5px auto;
+    font-size: 13.5px;
+  }
+
+  .mallview_info_box article {
+    max-width: 100%;
+  }
+
+  .mall_view_btns {
+  }
+
+  .mallview_add_cart_btn {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .mallview_add_cart_btn.category_only {
+    width: calc(100% - 90px) !important;
+    margin-left: 10px !important;
+  }
+
+  .mallview_info_qty {
+    width: 95%;
+    margin: 30px auto 10px;
+  }
+
+  .mallview_info_content ul li span:first-child {
+    font-size: 15px;
+  }
+
+  .mallview_info_content ul h2,
+  .mallview_info_content ul span:nth-child(2) {
+    font-size: 15px;
+  }
+
+  .mallview_info_content ul li span:first-child {
+    width: 30%;
+  }
+
+  .mallview_info_content ul h2,
+  .mallview_info_content ul span:nth-child(2) {
+    margin-left: 0;
+    width: 70%;
+  }
+
+  .mall_view_ad_link {
+    width: 100%;
+  }
+
+  .mall_view_ad_link a {
+    width: 49%;
+    margin-right: 1%;
+  }
+
+  .mall_view_ad_link a:last-child {
+    margin-right: 0;
+    margin-left: 1%;
+  }
+
+  .mall_view_ad_link a span {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .mallview_info_qty article {
+    max-width: 100%;
+  }
+
+  .mallview_info_list_btn button {
+    font-size: 13.5px;
+  }
+
+  .mallCategory-list_container.grid .mallCategory-list_wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .mallCategory-list_wrap,
+  .category-list_header {
+    display: none;
+  }
+}
+
+@media (max-width: 830px) {
+  #category_wrap {
+    min-height: unset;
+  }
+
+  .category_major,
+  .category_middle,
+  .category_minor {
+    float: unset;
+    width: 100%;
+    overflow-y: hidden;
+  }
+
+  .category_middle,
+  .category_minor {
+    /* margin-top: 50px; */
+    border-top: 50px solid #f3f4f6;
+  }
+
+  .category_middle_lists li {
+    width: 100%;
+    float: unset;
+  }
+
+  .category_major ul,
+  .category_minor ul,
+  .category_middle ul {
+    margin: 0;
+    padding: 0;
+    overflow-y: scroll;
+  }
+
+  .category_major ul,
+  .category_middle {
+    border-right: 0;
+  }
+
+  .category_middle_tit {
+    padding-top: 20px;
+  }
+
+  .category_middle_tit nav {
+    display: none;
+  }
+
+  .category_middle {
+    padding: 0;
+  }
+  .quote_market_body > div:first-child {
+    display: none;
+  }
+
+  .category_major,
+  .category_middle,
+  .category_minor {
+    height: fit-content;
+  }
+}
+
+/* ipad air */
+@media (max-width: 820px) {
+  /* index.js */
+  .idx_logo_btm {
+    height: 180px;
+    margin: 2rem auto 1.5rem;
+    width: 80%;
+  }
+
+  .idx_logo_btm p {
+    font-size: 14.5px;
+    margin: 10px 0;
+    width: 100%;
+  }
+
+  .idx_market {
+    height: 1400px;
+  }
+
+  .idx_market_wrap .market_swiper ul li {
+    width: calc(33% - 20px);
+    height: 18%;
+  }
+
+  .search_lists_result.pc .search_item_buy button,
+  .search_lists_result.pc .search_item_buy a {
+    width: 110px;
+    font-size: 12px;
+    padding: 0 5px;
+  }
+
+  .search_price_user .special,
+  .search_special_price {
+    font-size: 10.5px;
+  }
+
+  .search_price_user .special,
+  .search_item_price .search_price_min .one,
+  .search_one_price {
+    width: 65px;
+  }
+
+  .search_item_info {
+    font-size: 10.5px;
+  }
+
+  .search_list_data_desc p {
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: noWrap;
+  }
+
+  /*몰카테고리 */
+  .mallview_info_list_btn button {
+    font-size: 11px;
+  }
+
+  .mallCategory-list_container,
+  .category-list_container {
+    overflow: visible;
+  }
+
+  .mallCategory-list_wrap,
+  .category-list_wrap,
+  .mallCategory-info,
+  .category-list_header {
+    width: 100%;
+  }
+
+  .mallCategory-info__box,
+  .category-info {
+    height: 200px;
+    display: block;
+  }
+
+  .mallCategory-info__box-info:first-child {
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid #e7e7e7;
+    position: relative;
+  }
+
+  .mallCategory-info__box-info:nth-child(2) {
+    width: 25%;
+    float: left;
+    height: 48%;
+    align-items: center;
+    display: flex;
+    padding: 1% 0;
+  }
+
+  .mallCategory-info__box-info:nth-child(3),
+  .mallCategory-info__box-info:last-child {
+    width: 40%;
+    float: left;
+    height: 48%;
+    align-items: center;
+    display: flex;
+    padding: 1% 0;
+  }
+
+  .mallCategory-info__contents {
+    border-left: none;
+  }
+
+  .mallCategory-info__contents a:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .mallCategory-list_container,
+  .category_mall_container.list {
+    box-shadow: none;
+  }
+
+  .mallCategory-info {
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .mallCategory-list_header > div:first-child {
+    width: 11%;
+  }
+
+  .mallCategory-list_header > div:nth-child(2),
+  .mallCategory-list_header > div:nth-child(3) {
+    width: 25%;
+  }
+
+  .mallCategory-grid_product_link > a {
+    display: block;
+    width: 300px;
+    margin: 0 !important;
+  }
+
+  /* 카테고리 */
+  .category-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-search > div input {
+    width: 270px;
+  }
+
+  .category-info {
+    height: 300px;
+  }
+
+  .category-info__box {
+    height: 63%;
+    display: block;
+  }
+
+  .category-info > ul {
+    height: 37%;
+    border-bottom: 1px solid #555;
+  }
+
+  .category-info__box > .category-info__contents {
+    float: right;
+    margin-right: 5px;
+  }
+
+  .category-list_header {
+    display: flex;
+  }
+
+  .category-list_header > p {
+    flex: 1;
+  }
+
+  .category-list__title-box {
+    flex: 3;
+  }
+
+  .category-list__title-box > p:first-child {
+    margin-right: 10px;
+  }
+
+  .category-list_wrap > ul {
+    height: 100%;
+  }
+
+  .category-list_wrap > ul > li.category-info {
+    height: 100%;
+  }
+
+  .category-info__box {
+    height: 170px;
+  }
+
+  .category-info .category-info-list_blank {
+    display: none;
+  }
+  .category-info .category-info-list_item {
+    width: 100%;
+  }
+
+  .category-grid_stock_match {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 검색 search */
+  .search_main {
+    overflow: visible !important;
+  }
+
+  .search-list__header,
+  .search_main .flex-between.search-list__content,
+  .search_list_provider {
+    width: 100% !important;
+  }
+
+  .search-list__produc {
+    display: block !important;
+  }
+
+  .search-list__content-info {
+    width: calc(100% - 121px);
+  }
+
+  .search__filter-listItem-grid {
+    width: 130px !important;
+  }
+
+  .search__filter-list,
+  .search_filter_select_list {
+    grid-template-columns: repeat(1, 1fr);
+    width: 50%;
+  }
+
+  .search-list__content {
+    display: block !important;
+  }
+
+  .search-list__content .search-list__product {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .search-list__content .search-list__product .search-list__contents-provider,
+  .search-list__content .search-list__product a {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .search-list__content .search-list__product a > div {
+    width: fit-content;
+  }
+
+  .search_list_provider {
+    flex-wrap: wrap;
+    width: 100% !important;
+  }
+  .search_list_provider_1st {
+    width: 100%;
+    height: 100px;
+    border-top: 1px solid #ccc;
+    padding: 10px 0;
+    justify-content: center;
+  }
+
+  .search_list_provider_onday_non {
+    display: none;
+  }
+  .search_list_provider_2nd {
+    flex-wrap: wrap;
+    width: 100%;
+    height: 50px;
+    justify-content: center;
+  }
+  .search_list_provider_3rd {
+    flex-wrap: wrap;
+  }
+
+  .search_list_provider__goto,
+  .search_list_provider__goto-ask {
+    width: 150px;
+    font-size: 15px;
+  }
+
+  .search_list_provider__goto-ask {
+    width: 150px;
+    font-size: 15px;
+  }
+
+  .search__filter-list,
+  .search_filter_select_list {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100% !important;
+  }
+
+  .category_filter_box {
+    display: block;
+  }
+
+  .category_filter_box .category_page_title {
+    width: calc(100% - 11px);
+  }
+
+  .category_filter_box .category_page_title ol li {
+    width: fit-content;
+    float: left;
+  }
+
+  .category_filter_box .search_filter_close {
+    float: unset;
+    text-indent: 0;
+    width: 11px;
+    height: 17px;
+  }
+
+  .category_filter_box .search_filter_close p {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* 카테고리 parts/category */
+  .category-info table {
+    display: none;
+  }
+
+  .category_table.mobile {
+    display: block;
+  }
+
+  .category_list_item {
+    border-bottom: 1px solid #cecece;
+    margin: 15px 0 15px;
+  }
+
+  .category_list_img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .category_list_img img {
+    display: block;
+    width: 90px;
+    height: auto;
+  }
+
+  .category_list_num,
+  .category_list_package {
+    height: 21px;
+    margin: 3px 0;
+  }
+
+  .category_list_num span,
+  .category_list_num p {
+    display: inline-block;
+  }
+
+  .category_list_num span {
+    font-weight: 400;
+  }
+
+  .category_list_num p {
+    margin-left: 5px;
+  }
+
+  .category_list_package span,
+  .category_list_package p {
+    display: inline-block;
+  }
+
+  .category_list_package span {
+    font-weight: 400;
+  }
+
+  .category_list_package p {
+    margin-left: 5px;
+  }
+
+  .category_list_btn {
+    width: 100%;
+    height: 70px;
+    margin: 15px 0 20px;
+  }
+
+  .category_list_btn a {
+    float: right;
+  }
+
+  .category_list_notice {
+    clear: both;
+    float: right;
+    font-size: 10px;
+    color: #a6a9ad !important;
+    margin-top: 10px;
+  }
+}
+
+/* Ipad Air 직전 */
+@media (max-width: 830px) {
+  .mallCategory-list_container.grid .mallCategory-list_wrap.en {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Ipad Air */
+@media (max-width: 820px) {
+  .category_view_list {
+    width: 100%;
+  }
+
+  .center-body,
+  .parent {
+    display: block !important;
+  }
+
+  .parent h4 {
+    padding: 0;
+    width: 38%;
+    justify-content: center;
+  }
+  .center-nav {
+    width: 62%;
+  }
+  .center-nav > div {
+    padding-top: 15px;
+  }
+
+  .center-nav > div span.cursor {
+    font-size: 12.5px;
+  }
+
+  /* 검색 search_lists */
+  .search_list_header_wrap {
+    width: 100%;
+  }
+
+  .search_list_header_wrap > div {
+    width: 100%;
+  }
+
+  .category_view_list .swiper .swiper-slide {
+    height: 150px;
+  }
+
+  .search_list_header_wrap label:first-child {
+    margin: 5px 0 0;
+  }
+
+  .search_list_header_wrap label {
+    margin: 5px 0 0;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .search_list_header_wrap label:nth-child(4) {
+    margin: 5px 0 0;
+  }
+
+  .search_list_header_wrap label .chakra-radio__label {
+    width: 90%;
+  }
+
+  .search_list_content {
+    display: block;
+  }
+
+  .search-list__product {
+    width: 100%;
+    justify-content: left;
+  }
+
+  .search-list_content-dataSheetBox {
+    width: 100%;
+    margin-top: 20px;
+    clear: both;
+  }
+
+  .search-list__contents-provider {
+    justify-content: flex-end;
+  }
+
+  .search-list__product a {
+    justify-content: flex-end;
+    display: flex;
+  }
+
+  .search-list__product a .datasheet {
+    align-items: center;
+    justify-content: center;
+    display: flex !important;
+    margin: 5px 0 0 0 !important;
+  }
+
+  /*  고객센터 검색창 */
+  .search-input-box input {
+    width: 55%;
+  }
+
+  .menu-bar ul li a,
+  .menu-bar ul li button {
+    display: block;
+    color: #fff;
+    font-size: 15px;
+    padding: 17px 0;
+    margin: 0 auto;
+  }
+
+  .menu-bar ul li {
+    flex: 1 1;
+    text-align: center;
+  }
+
+  .menu-bar ul li a span,
+  .menu-bar ul li button span {
+    display: block;
+    margin-right: 5px;
+    font-size: 15px;
+  }
+
+  /* 카테고리 */
+  .category-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .category-info {
+    width: 100%;
+  }
+  .part_view_bc {
+    margin-left: 15px;
+  }
+
+  /* marketplace */
+
+  .mallCategory_wrap.ko .market-category-title {
+    display: block;
+  }
+
+  .mallCategory_wrap.ko .market-category-title .category-search {
+    display: block;
+    height: 80px;
+  }
+
+  .mallCategory_wrap.ko .market_title_img {
+    margin: 0 auto 20px;
+    width: 200px;
+    height: 30px;
+  }
+
+  .mallCategory_wrap.ko .market-category-title .category-search > div {
+    width: 100%;
+  }
+
+  .mallCategory_wrap.ko .category-search > div input {
+    width: calc(100% - 35px);
+  }
+
+  .mallCategory_wrap.ko .category-search > div button {
+    width: 35px;
+  }
+}
+
+/* Pad & 모바일 예외  */
+@media (max-width: 700px) {
+  .mallCategory-list_container.grid .mallCategory-list_wrap.en {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .search_filter_box {
+    grid-template-columns: 1fr 4fr;
+  }
+
+  ul.search_category_list li {
+    width: 25%;
+  }
+
+  /* search lists */
+  .search_lists_result.pc {
+    display: none;
+  }
+
+  .search_lists_result.mobile {
+    display: block;
+  }
+
+  .search_filter_box {
+    grid-template-columns: 1fr 3fr;
+  }
+
+  ul.search_category_list li {
+    width: calc(100% / 3);
+  }
+
+  .category_filter_box ul.search_category_list li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    width: calc(100% / 3);
+  }
+
+  .mallCategory-info__box-info:first-child div {
+    width: calc(100% - 100px);
+  }
+
+  ul.search_category_list li p {
+    font-size: 10px;
+  }
+
+  .search__filter_title {
+    width: 130px;
+  }
+
+  .category_filter_box .search__filter_title {
+    width: 100%;
+  }
+
+  /* 카테고리 몰 mall category */
+  .mall_table.list {
+    display: block;
+    box-shadow: none;
+  }
+
+  .mall_table_item {
+    border-bottom: none;
+    margin: 50px auto 0;
+    width: 98%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+  }
+
+  .mall_table_item:first-child {
+    margin-top: 5px;
+  }
+  .mall_table_item .mall_item_info,
+  .mall_table_item .mall_item_cnt,
+  .mall_table_item .mall_item_notice,
+  .mall_table_item .mall_item_btns {
+    float: unset;
+    width: 100%;
+  }
+
+  .mall_item_names {
+    padding-left: 20px;
+  }
+
+  .mall_item_cnt {
+    margin-top: 20px;
+    justify-content: flex-start;
+  }
+
+  .mall_item_cnt b {
+    display: inline-block;
+  }
+
+  .mall_item_cnt p span {
+    margin-left: 5px;
+  }
+
+  .mall_item_notice {
+    margin-top: 20px;
+  }
+
+  .mall_item_notice > div {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .mall_item_notice .rightNow,
+  .mall_item_notice .specialPrice {
+    border: none;
+    font-weight: 500;
+  }
+
+  .mall_item_notice .rightNow svg,
+  .mall_item_notice .specialPrice svg {
+    display: block;
+    padding-left: 3px;
+  }
+
+  .mall_item_notice .rightNow {
+    margin: 0 5px 0 0;
+  }
+  .mall_item_notice .specialPrice {
+    margin: 0 0 0 5px;
+  }
+
+  .mall_item_prices {
+    background-color: #f6f7f8;
+    padding: 10px;
+  }
+
+  .mall_item_notice .price_before {
+    margin: 0 5px 0 0;
+  }
+
+  .mall_item_notice .price_after {
+    margin: 0 0 0 5px;
+  }
+
+  .mall_table_item .mall_item_btns {
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-top: 20px;
+  }
+
+  .mall_item_btns .data_sheet {
+    margin: 0 1% 0 0;
+    width: 48%;
+  }
+
+  .mall_item_btns .buy_btn {
+    margin: 0 0 0 1%;
+    width: 48%;
+  }
+
+  /* 마켓플레이스 */
+  .market_table.list {
+    display: block;
+    box-shadow: none;
+  }
+
+  .market_table_item {
+    border-bottom: none;
+    margin: 50px auto 0;
+    width: 98%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+  }
+
+  .market_table_item:first-child {
+    margin-top: 5px;
+  }
+  .market_table_item .market_item_info,
+  .market_table_item .market_item_cnt,
+  .market_table_item .market_item_notice,
+  .market_table_item .market_item_btns {
+    float: unset;
+    width: 100%;
+  }
+
+  .market_item_names {
+    padding-left: 20px;
+  }
+
+  .market_item_cnt {
+    margin-top: 20px;
+    justify-content: flex-start;
+  }
+
+  .market_item_cnt b {
+    display: inline-block;
+  }
+
+  .market_item_cnt p span {
+    margin-left: 5px;
+  }
+
+  .market_item_notice {
+    margin-top: 20px;
+  }
+
+  .market_item_notice > div {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .market_item_notice .rightNow,
+  .market_item_notice .specialPrice {
+    border: none;
+    font-weight: 500;
+  }
+
+  .market_item_notice .rightNow svg,
+  .market_item_notice .specialPrice svg {
+    display: block;
+    padding-left: 3px;
+  }
+
+  .market_item_notice .rightNow {
+    margin: 0 5px 0 0;
+  }
+  .market_item_notice .specialPrice {
+    margin: 0 0 0 5px;
+  }
+
+  .market_item_prices {
+    background-color: #f6f7f8;
+    padding: 10px;
+  }
+
+  .market_item_notice .price_before {
+    margin: 0 5px 0 0;
+  }
+
+  .market_item_notice .price_after {
+    margin: 0 0 0 5px;
+  }
+
+  .market_table_item .market_item_btns {
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-top: 20px;
+  }
+
+  .market_item_btns .data_sheet {
+    margin: 0 1% 0 0;
+    width: 48%;
+  }
+
+  .market_item_btns .buy_btn {
+    margin: 0 0 0 1%;
+    width: 48%;
+  }
+
+  .market_table_header {
+    display: none;
+  }
+}
+
+/* 모바일  */
+@media (max-width: 480px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 30px !important;
+  }
+
+  .swiper-button-next,
+  .swiper-rtl .swiper-button-prev {
+    right: 0;
+    left: auto;
+  }
+
+  .swiper-button-prev,
+  .swiper-rtl .swiper-button-next {
+    left: 0;
+    right: auto;
+  }
+
+  .affiliate_bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #222;
+    opacity: 0.25;
+  }
+
+  .affiliate_banner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .affiliate_banner p {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    color: #fff;
+    font-size: 13.5px;
+  }
+
+  .affiliate_banner h2 {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    font-size: 23px;
+    color: #fff;
+  }
+
+  .affiliate_banner a {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 210px;
+    transform: translateX(-50%);
+    z-index: 100;
+  }
+
+  .affiliate_warning {
+    font-size: 15px !important;
+  }
+
+  .affiliate_notice .affiliate_img h4 {
+    font-size: 13px;
+  }
+
+  .affiliate_notice .affiliate_img img {
+    max-width: 75%;
+    margin: 0 auto;
+  }
+}
+
+/* 모바일(구) */
+@media (max-width: 370px) {
+  .mallview_info_list_btn {
+    font-size: 10px;
+  }
+
+  .category-search > div input {
+    width: 200px;
+  }
+  .mallview_info_content p {
+    font-size: 11px;
+  }
+}
+
+/* Jam's PC */
+@media (max-height: 800px) {
+  .customer_feedback_cont_title {
+    margin-top: 20px;
+  }
+
+  .customer_feedback_box .service_view_body_cont .service_qna_write_content {
+    min-height: 230px;
+  }
+}
+
+/* 검색바 내부의 힌트 input만 숨기기 */
+.search_box .rbt-input-hint {
+  display: none !important;
+}
+
+.quotes_title {
+  font-weight: 500;
+  font-size: 1.5em;
+}

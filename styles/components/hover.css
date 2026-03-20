@@ -1,0 +1,239 @@
+/* 기본 및 공통 hover */
+.top-boar__register:hover {
+  background-color: var(--panda-main-color);
+  color: white !important;
+}
+
+.header_tp_lft li:hover,
+.header_tp_rt li:hover {
+  background-color: #71717b;
+  color: #fff;
+}
+
+.header_trans_lang > div:hover {
+  background-color: #71717b;
+  cursor: pointer;
+}
+
+.header_trans_lang nav div:hover {
+  background-color: #e7e8e9;
+  cursor: pointer;
+}
+
+.header_trans_lang nav div:hover span {
+  color: #222;
+  cursor: pointer;
+}
+
+.language_version_ko:hover,
+.language_version_en:hover {
+  /* background-color: #e7e8e9; */
+  height: 50px !important;
+}
+
+/* 헤더 hover */
+.header-link:not(:nth-child(1)):hover a {
+  color: #000;
+}
+
+.header_md_goto a:hover span {
+  margin-right: 6px;
+  transition: 0.5s;
+}
+
+.header_menu li:hover,
+.header_mypage li:hover {
+  background-color: #e7e8e9;
+}
+
+.header_keyword_area a:hover span {
+  /* text-shadow: 0 1px 5px rgba(255, 53, 66, 1); */
+  color: rgba(255, 53, 66, 1);
+  height: 20px;
+}
+
+.profile_link:hover {
+  background-color: #e7e8e9;
+}
+
+.profile_goto a:hover,
+.profile_goto button:hover {
+  background-color: #e7e8e9;
+}
+.header_md_goto a:hover span {
+  margin-right: 6px;
+  transition: 0.5s;
+}
+
+/* 메인 index  */
+.idx_goto > div a:last-child:hover {
+  background: #c0392b;
+}
+.idx_goto > div a:hover {
+  background-color: #71717b;
+}
+
+.idx_banner2 .chakra-button:hover {
+  background-color: #71717b !important;
+}
+
+.idx_market .market_btn.quotes:hover {
+  background-color: #71717b;
+}
+
+.idx_market .market_btn:hover {
+  background: #c0392b;
+}
+
+.idx_market .market_btn.backOrder:hover {
+  background-color: #71717b;
+}
+
+.idx_tabs button:hover {
+  font-weight: 600;
+}
+
+.ranking_list ul li:hover {
+  background-color: #f6f7f9;
+  cursor: pointer;
+}
+
+.ranking_list ul li:hover button {
+  color: #14181f;
+}
+
+.market_goPanda_btn:hover div {
+  background-color: #71717b;
+}
+
+/* 카테고리 & 몰카테고리 & inventory */
+.category_major ul li:hover p,
+.category_middle ul li:hover p {
+  font-weight: 600;
+}
+
+.category_major ul li a:hover img,
+.category_middle ul li a:hover img,
+.category_minor ul li a:hover img {
+  /* filter: opacity(1) drop-shadow(0 0 0 #c0392b); */
+  filter: opacity(0.3) drop-shadow(0 0 0 red);
+}
+
+.mallview_info_qty button:hover {
+  background-color: #71717b;
+}
+
+.mypage_menu ul li button:hover,
+.board_menu ul li button:hover {
+  background-color: rgba(20, 24, 31, 0.12);
+}
+
+.quote_market_btn button:hover {
+  background-color: #71717b !important;
+}
+
+.quote_market_btn_en button:hover {
+  background-color: #71717b !important;
+}
+
+.quote_done_btn:hover,
+.quote_done_btn_en:hover {
+  background-color: #71717b !important;
+}
+
+.market_done_btn:hover {
+  background-color: #c0392b;
+}
+
+.quote_market_del > div button:hover {
+  font-weight: bold;
+}
+
+.quote_market_del_en > div button:hover {
+  font-weight: bold;
+}
+
+/* 검색 search lists */
+ul.search_category_list li > div label:hover {
+  /* background-color: #3a415a; */
+  /* color: #fff; */
+  background-color: rgba(20, 24, 31, 0.12);
+}
+
+/* 주문 메인 호버 */
+.cart_main_go_main:hover {
+  background-color: #ecf0f1 !important;
+}
+
+.cart_main_go_order:hover {
+  background-color: #c0392b !important;
+}
+
+/* 판다봇 견적 / 견적내역, 견적상세, 일반견적, BOM 견적 */
+.quote_request_file_ask_btn button:hover {
+  background-color: #c0392b;
+}
+
+/* 검색 search lists */
+.search_item_button a.back_order {
+  background-color: #fff;
+  color: #e53e3e !important;
+  border: 1px solid #e53e3e;
+}
+.search_item_button a.back_order:hover {
+  background-color: #71717b;
+}
+
+.search_list_provider_3rd.back_order_btn:hover {
+  background-color: #71717b;
+}
+
+.search_list_provider_3rd.back_order_btn.inventory_btn:hover {
+  background-color: #f39c12 !important;
+}
+
+.search_item_button a.ask:hover {
+  background-color: #71717b;
+}
+
+.quote_request_file_how:hover,
+.quote_request_option_key:hover,
+.quote_request_ask_btn:hover {
+  background-color: #71717b !important;
+  font-weight: 400 !important;
+}
+.search__filter-reset:hover {
+  background-color: #636e72 !important;
+}
+.search_filter_box__selected-btn:hover {
+  background-color: #c0392b !important;
+}
+
+.search_list_provider__goto:hover {
+  background-color: #c0392b !important;
+}
+.search_list_provider__goto-ask:hover {
+  background-color: #f39c12 !important;
+}
+
+.quote_goto > div a:last-child:hover {
+  background: #c0392b;
+}
+.quote_goto > div a:hover {
+  background-color: #71717b;
+}
+
+/* 장바구니 */
+.cart_order_find_address:hover {
+  background-color: #ff3542 !important;
+  color: #fff !important;
+}
+
+.category_list_link:hover,
+.category-grid_stock_match_box > a:hover div {
+  background-color: #c0392b !important;
+}
+
+.category_english_quote_btn:hover {
+  background-color: #71717b !important;
+}

@@ -1,0 +1,615 @@
+.market_cart_en {
+  max-width: 1100px !important;
+  width: 100%;
+  margin: 30px auto 0;
+}
+
+/* 영문 견적바구니 */
+.quote_market_banner_en {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  height: 100px;
+  background-color: #0f0f0f;
+  margin: 15px auto 0;
+}
+
+.quote_market_banner_en h3 {
+  color: #fff;
+  font-size: 45px;
+  float: left;
+  padding: 15px 70px 15px 4%;
+  display: block;
+  width: calc(100% - 400px);
+  position: relative;
+  font-weight: 600;
+}
+
+.quote_market_indicate_en {
+  float: right;
+  width: 400px;
+  height: 100%;
+}
+
+.quote_market_indicate_en > div.active {
+  background-color: #fff;
+}
+
+.quote_market_indicate_en > div {
+  float: left;
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.quote_market_banner_en h3::before {
+  content: "";
+  width: 0;
+  height: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  border: 50px solid transparent;
+  right: -34px;
+  border-right: 0;
+  border-left: 35px solid #0f0f0f;
+  filter: drop-shadow(6px 0 3px rgba(0, 0, 39, 0.2));
+}
+
+.quote_market_indicate_en > div.active::before {
+  content: "";
+  width: 0;
+  height: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  border: 50px solid transparent;
+  right: -34px;
+  border-right: 0;
+  border-left: 35px solid #fff;
+  filter: drop-shadow(6px 0 3px rgba(0, 0, 39, 0.2));
+}
+
+.quote_market_bx_en {
+  position: absolute;
+  top: 50%;
+  left: 60%;
+  transform: translate(-60%, -50%);
+  width: 100px;
+}
+
+.quote_market_bx_en img {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  display: block;
+  /* filter: invert(94%) sepia(11%) saturate(7123%) hue-rotate(309deg)
+      brightness(142%) contrast(95%); */
+  filter: invert(83%) sepia(8%) saturate(168%) hue-rotate(179deg)
+    brightness(108%) contrast(82%);
+}
+
+.quote_market_indicate_en > div.active .quote_market_bx_en img {
+  /* filter: invert(71%) sepia(21%) saturate(6025%) hue-rotate(358deg)
+      brightness(103%) contrast(106%); */
+
+  filter: invert(0%) sepia(89%) saturate(7457%) hue-rotate(196deg)
+    brightness(84%) contrast(100%);
+}
+.quote_market_indicate_en > div.active .quote_market_bx_en p {
+  color: #0f0f0f;
+}
+
+.quote_market_bx_en p {
+  margin-top: 5px;
+  text-align: center;
+  font-size: 14.5px;
+  /* color: #f9e79f; */
+  color: #d1d5dc;
+  font-weight: 600;
+}
+
+/* 견적바구니 바디 */
+.quote_market_head_en {
+  padding: 0 4%;
+  margin: 20px 0 0 0;
+}
+
+.quote_market_head_en p {
+  font-weight: 400;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.quote_market_content_en {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  margin: 20px auto;
+  padding: 0 3%;
+}
+
+.quote_market_content_en > div {
+  min-height: 100%;
+}
+
+.quote_market_content_en > div table {
+  width: 100%;
+  margin: 0 auto 50px;
+  max-width: 1100px;
+}
+
+.quote_market_content_en > div table tr {
+  border-top: 1px solid #573838;
+}
+
+.quote_market_content_en > div table tr th {
+  text-align: left;
+  border-bottom: 1px solid #dcdcdc;
+  background-color: #fbfbfb;
+  width: 250px;
+  padding: 10px 25px;
+  font-weight: 400;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #000;
+}
+
+.quote_market_content_en > div table tr th span {
+  font-size: 6.5px;
+  color: #ea2f3c;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.quote_market_content_en > div table tr td {
+  padding: 15px 0 15px 0px;
+  border-bottom: 1px solid #dcdcdc;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.quote_market_content_en > div table tr td input {
+  width: 380px;
+  padding: 0 10px;
+  border: 1px solid #d6d6d6;
+  line-height: 30px;
+  margin-left: 15px;
+}
+
+.quote_market_body_en {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  padding: 0 3%;
+}
+
+.quote_market_body_en > div {
+  width: 100%;
+}
+
+.quote_market_body_info_en > div:first-child {
+  width: 100%;
+  float: left;
+  margin-right: 7.5px;
+  text-align: center;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-weight: var(--chakra-fontWeights-semibold);
+  color: #b2b2b2;
+}
+
+.quote_market_number_en {
+  height: 100%;
+  height: 84px;
+}
+
+.quote_market_number_bx_en {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.quote_market_number_input_en {
+  width: 100px;
+}
+
+.quote_market_del_en {
+  display: flex;
+  align-items: center;
+  width: unset;
+  height: 50px;
+  background-color: #f7f7f8;
+  border-bottom: 1px solid #989ba2;
+  margin: 0px 3%;
+}
+
+.quote_market_del_en > div {
+  padding-left: 20px;
+}
+
+.quote_market_del_en > div button {
+  color: #ffffff;
+  font-weight: 400;
+  border: 1px solid #707070;
+  background-color: #707070 !important;
+  margin-right: 10px;
+  width: 72px;
+}
+
+.quote_market_btn_en {
+  width: 500px !important;
+  margin: 40px !important;
+  padding: 0px 30px;
+}
+
+.quote_market_btn_en button {
+  background-color: #0f0f0f !important;
+  border: 1px solid #0f0f0f !important;
+  width: 200px;
+  height: 50px;
+  padding: 8px;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 3px;
+}
+
+.quote_market_table_mobile_en {
+  display: none;
+}
+
+.quote_market_select_all_en {
+  display: block;
+  padding-left: 2%;
+  margin-bottom: 15px;
+}
+
+.quote_market_select_all_en span.chakra-checkbox__control {
+  border: 2px solid #dcdcdc !important;
+}
+
+.quote_market_table_mobile_en .quote_market_no_items_en {
+  width: 100%;
+  height: 250px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+}
+
+.quote_market_item_en {
+  width: 98%;
+  height: 100%;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.15);
+  margin: 0 auto 30px;
+  padding: 20px;
+}
+
+.quote_item_tp_en {
+  width: 100%;
+  height: 20px;
+  margin-bottom: 20px;
+}
+
+.quote_item_chk_en {
+  float: left;
+  margin: 2.5px;
+}
+
+.quote_item_del_en {
+  float: right;
+}
+
+.quote_item_info_en {
+  width: 100%;
+  position: relative;
+}
+
+.quote_item_brand_en {
+  font-size: 13.5px;
+}
+
+.quote_item_name_en {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.quote_item_cnt_en {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.quote_item_cnt_en span {
+  color: #90a1b9;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.quote_item_cnt_en p {
+  display: inline-block;
+}
+
+.quote_item_num_en {
+  width: 100%;
+  position: relative;
+  margin-top: 10px;
+  height: 35px;
+}
+
+.quote_item_num_en span {
+  color: #90a1b9;
+  float: left;
+  display: block;
+  padding: 5px 0;
+  margin-right: 5px;
+}
+
+.quote_item_num_en .quote_market_number_bx {
+  float: left;
+  margin-left: 5px;
+  width: calc(100% - 85px);
+}
+
+.quote_item_num_en .quote_market_number_bx .quote_market_number_input_en {
+  width: 100%;
+}
+
+.quote_item_prices_en {
+  width: 100%;
+  position: relative;
+  height: 30px;
+  margin-top: 10px;
+}
+
+.quote_item_prices_en > span {
+  color: #90a1b9;
+  float: left;
+  display: block;
+  padding: 5px 0;
+  margin-right: 5px;
+}
+
+.quote_item_prices_en .quote_item_desired_en {
+  float: left;
+  width: calc(100% - 96px);
+  margin-left: 5px;
+}
+
+.quote_item_prices_en .quote_item_desired_en input {
+  display: block;
+  float: left;
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid #333;
+}
+
+/* 영문판 견적완료 */
+.quote_done_banner_en {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  height: 100px;
+  background-color: #0f0f0f;
+  margin-top: 15px;
+}
+
+.quote_done_banner_en h3 {
+  color: #fff;
+  font-size: 45px;
+  float: left;
+  padding: 15px 70px 15px 4%;
+  display: block;
+  width: calc(100% - 400px);
+  position: relative;
+  font-weight: 600;
+}
+
+.quote_done_indicate_en {
+  float: right;
+  width: 400px;
+  height: 100%;
+}
+
+.quote_done_indicate_en > div.active {
+  background-color: #fff;
+}
+
+.quote_done_indicate_en > div {
+  float: left;
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.quote_done_indicate_en > div.active::before {
+  content: "";
+  width: 0;
+  height: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  border: 50px solid transparent;
+  left: 0px;
+  border-right: 0;
+  border-left: 35px solid #0f0f0f;
+  filter: drop-shadow(6px 0 3px rgba(0, 0, 39, 0.2));
+}
+
+.quote_done_bx_en {
+  position: absolute;
+  top: 50%;
+  left: 60%;
+  transform: translate(-60%, -50%);
+  width: 100px;
+}
+
+.quote_done_banner_en h3::before {
+  content: "";
+  width: 0;
+  height: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  border: 50px solid transparent;
+  right: -34px;
+  border-right: 0;
+  border-left: 35px solid #0f0f0f;
+  filter: drop-shadow(6px 0 3px rgba(0, 0, 39, 0.2));
+}
+
+.quote_done_bx_en img {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  display: block;
+  /* filter: invert(94%) sepia(11%) saturate(7123%) hue-rotate(309deg)
+    brightness(142%) contrast(95%); */
+  filter: invert(83%) sepia(8%) saturate(168%) hue-rotate(179deg)
+    brightness(108%) contrast(82%);
+}
+
+.quote_done_indicate_en > div.active .quote_done_bx_en img {
+  /* filter: invert(71%) sepia(21%) saturate(6025%) hue-rotate(358deg)
+    brightness(103%) contrast(106%); */
+  filter: invert(0%) sepia(89%) saturate(7457%) hue-rotate(196deg)
+    brightness(84%) contrast(100%);
+}
+.quote_done_indicate_en > div.active .quote_done_bx_en p {
+  color: #0f0f0f;
+}
+
+.quote_done_bx_en p {
+  margin-top: 5px;
+  text-align: center;
+  font-size: 14.5px;
+  /* color: #f9e79f; */
+  color: #d1d5dc;
+  font-weight: 600;
+}
+
+.quote_done_btn_en {
+  width: 200px;
+  height: 50px;
+  background-color: #0f0f0f;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 15px;
+}
+
+.quote_done_noted_en_mobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  /* 영문판 마켓 플레이스 */
+  .marketPlace_category.en {
+    width: 100%;
+    margin-bottom: 35px;
+  }
+
+  .market_en .market-category-title,
+  .marketPlace_en {
+    padding: 0 3%;
+  }
+}
+
+@media (max-width: 950px) {
+  .quote_market_banner_en {
+    height: 200px !important;
+  }
+
+  .quote_market_banner_en h3 {
+    width: 100% !important;
+    height: 100px !important;
+    float: unset !important;
+  }
+
+  .quote_market_indicate_en {
+    float: unset !important;
+    width: 100% !important;
+    height: 100px !important;
+  }
+
+  .quote_market_bx_en {
+    position: absolute;
+
+    left: 50%;
+    transform: translate(-50%, -50%) !important;
+    width: 100px;
+  }
+
+  .quote_done_banner_en {
+    height: 200px;
+  }
+
+  .quote_done_banner_en h3 {
+    float: unset;
+    width: 100%;
+    height: 100px;
+  }
+
+  .quote_done_indicate_en {
+    float: unset;
+    width: 100%;
+    height: 100px;
+  }
+}
+
+@media (max-width: 830px) {
+  .quote_market_body_en > div:first-child {
+    display: none;
+  }
+
+  .quote_market_table_mobile_en {
+    display: block;
+  }
+
+  .quote_market_del_en {
+    background-color: #fff;
+    border-bottom: none;
+  }
+
+  .quote_market_item_en:last-child {
+    margin: 0 auto 10px;
+  }
+}
+
+@media (max-width: 650px) {
+  .quote_market_content_en > div table tr th {
+    width: 150px;
+    font-size: 12.5px;
+    padding: 10px 3px;
+  }
+  .quote_market_content_en > div table tr td {
+    width: calc(100% - 150px);
+  }
+
+  .quote_market_content_en > div table tr td input {
+    width: 95%;
+  }
+
+  .quote_done_body_en {
+    padding: 0 2%;
+  }
+
+  .quote_done_noted_en {
+    display: none;
+  }
+
+  .quote_done_noted_en_mobile {
+    display: block;
+    line-height: 30px;
+  }
+}

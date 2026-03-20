@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pandaparts.co.kr/</loc>
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://pandaparts.co.kr/marketplace/market</loc>  
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://pandaparts.co.kr/parts/mallcategory/32</loc>  
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pandaparts.co.kr/board/board_view?no=78&amp;type=notice</loc>  
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://pandaparts.co.kr</loc>  
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://pandaparts.co.kr/en</loc>  
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+</urlset>

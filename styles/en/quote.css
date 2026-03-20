@@ -1,0 +1,13 @@
+.quote_lists_table_en_mobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .quote_lists_table_en_pc {
+    display: none;
+  }
+
+  .quote_lists_table_en_mobile {
+    display: block;
+  }
+}
